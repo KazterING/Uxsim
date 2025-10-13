@@ -1,0 +1,8 @@
+metrica,valor,unidad
+total_nodos,556.0,nodos
+total_enlaces,1178.0,enlaces
+longitud_total_km,84.81474620916985,km
+densidad_enlaces_por_km2,375.1592356687898,enlaces/km²
+velocidad_promedio_kmh,29.970458404074705,km/h
+vehiculos_simulados,14199.0,vehículos
+densidad_vehicular,12.053480475382003,veh/enlace

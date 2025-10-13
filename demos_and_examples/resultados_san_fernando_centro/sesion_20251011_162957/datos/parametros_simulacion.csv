@@ -1,0 +1,8 @@
+parametro,valor,descripcion
+ubicacion,San Fernando Centro,Ubicación de la simulación
+radio_descarga_m,1500,Radio de descarga OSM
+duracion_simulacion_s,1800,Duración total simulada
+porcentaje_vehiculos_visibles,40,Porcentaje de vehículos visibles
+coordenada_centro_lat,-34.5927,Latitud del centro
+coordenada_centro_lon,-71.0,Longitud del centro
+fecha_simulacion,20251011_174743,Timestamp

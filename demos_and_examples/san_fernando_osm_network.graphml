@@ -21,7 +21,7 @@
 <key id="d2" for="graph" attr.name="crs" attr.type="string"/>
 <key id="d1" for="graph" attr.name="created_with" attr.type="string"/>
 <key id="d0" for="graph" attr.name="created_date" attr.type="string"/>
-<graph edgedefault="directed"><data key="d0">2025-10-10 08:30:59</data>
+<graph edgedefault="directed"><data key="d0">2025-10-11 00:04:47</data>
 <data key="d1">OSMnx 2.0.6</data>
 <data key="d2">EPSG:32719</data>
 <data key="d3">True</data>
@@ -16075,7 +16075,7 @@
 <edge source="243658081" target="1170486759" id="0">
   <data key="d8">[1030132131, 1030132132, 1030132134, 1030132120, 1030132121]</data>
   <data key="d9">motorway</data>
-  <data key="d10">['4', '2', '3']</data>
+  <data key="d10">['2', '4', '3']</data>
   <data key="d11">120</data>
   <data key="d12">Ruta 5 Sur</data>
   <data key="d13">True</data>
@@ -16127,7 +16127,7 @@
 </edge>
 <edge source="1170570139" target="726965090" id="0">
   <data key="d8">[565635976, 700771006, 302936479]</data>
-  <data key="d9">['unclassified', 'motorway_link']</data>
+  <data key="d9">['motorway_link', 'unclassified']</data>
   <data key="d10">1</data>
   <data key="d11">50</data>
   <data key="d12">Caletera 5 Sur</data>
@@ -16300,7 +16300,7 @@
 </edge>
 <edge source="243658141" target="4831046819" id="0">
   <data key="d8">[302935626, 680978283, 490937948, 85621134]</data>
-  <data key="d9">['unclassified', 'living_street', 'residential']</data>
+  <data key="d9">['living_street', 'residential', 'unclassified']</data>
   <data key="d10">2</data>
   <data key="d12">Acceso a Los Huertos</data>
   <data key="d13">False</data>
@@ -16310,7 +16310,7 @@
 </edge>
 <edge source="4831046819" target="243658141" id="0">
   <data key="d8">[302935626, 680978283, 490937948, 85621134]</data>
-  <data key="d9">['unclassified', 'living_street', 'residential']</data>
+  <data key="d9">['living_street', 'residential', 'unclassified']</data>
   <data key="d10">2</data>
   <data key="d12">Acceso a Los Huertos</data>
   <data key="d13">False</data>
@@ -17451,7 +17451,7 @@
 </edge>
 <edge source="314152130" target="4527523234" id="0">
   <data key="d8">[679640750, 28597918, 679640751]</data>
-  <data key="d9">['unclassified', 'residential']</data>
+  <data key="d9">['residential', 'unclassified']</data>
   <data key="d10">2</data>
   <data key="d12">Callejón La Marinana</data>
   <data key="d13">False</data>
@@ -17790,7 +17790,7 @@
 </edge>
 <edge source="2343330510" target="10261563652" id="0">
   <data key="d8">[225568073, 926195270]</data>
-  <data key="d9">['unclassified', 'residential']</data>
+  <data key="d9">['residential', 'unclassified']</data>
   <data key="d12">Unión Americana</data>
   <data key="d13">False</data>
   <data key="d15">False</data>
@@ -18653,7 +18653,7 @@
 </edge>
 <edge source="4527523234" target="314152130" id="0">
   <data key="d8">[28597918, 679640750, 679640751]</data>
-  <data key="d9">['unclassified', 'residential']</data>
+  <data key="d9">['residential', 'unclassified']</data>
   <data key="d10">2</data>
   <data key="d12">Callejón La Marinana</data>
   <data key="d13">False</data>
@@ -18894,7 +18894,7 @@
 </edge>
 <edge source="4527451910" target="4527451938" id="0">
   <data key="d8">[679640754, 28598163]</data>
-  <data key="d9">['unclassified', 'residential']</data>
+  <data key="d9">['residential', 'unclassified']</data>
   <data key="d10">2</data>
   <data key="d12">Ruta I-255</data>
   <data key="d13">False</data>
@@ -19144,7 +19144,7 @@
 </edge>
 <edge source="1232886804" target="1232885778" id="0">
   <data key="d8">[107235362, 107235379]</data>
-  <data key="d9">['unclassified', 'residential']</data>
+  <data key="d9">['residential', 'unclassified']</data>
   <data key="d13">False</data>
   <data key="d15">False</data>
   <data key="d16">1384.056268351433</data>
@@ -20189,7 +20189,7 @@
 </edge>
 <edge source="314158345" target="4527558281" id="0">
   <data key="d8">[679639619, 456497948]</data>
-  <data key="d9">['unclassified', 'residential']</data>
+  <data key="d9">['residential', 'unclassified']</data>
   <data key="d10">2</data>
   <data key="d12">Camino La Paloma</data>
   <data key="d13">False</data>
@@ -20219,7 +20219,7 @@
 </edge>
 <edge source="4527558281" target="314158345" id="0">
   <data key="d8">[679639619, 456497948]</data>
-  <data key="d9">['unclassified', 'residential']</data>
+  <data key="d9">['residential', 'unclassified']</data>
   <data key="d10">2</data>
   <data key="d12">Camino La Paloma</data>
   <data key="d13">False</data>
@@ -21227,7 +21227,7 @@
 </edge>
 <edge source="1232885778" target="1232886804" id="0">
   <data key="d8">[107235362, 107235379]</data>
-  <data key="d9">['unclassified', 'residential']</data>
+  <data key="d9">['residential', 'unclassified']</data>
   <data key="d13">False</data>
   <data key="d15">True</data>
   <data key="d16">1384.056268351433</data>
@@ -22067,7 +22067,7 @@
   <data key="d8">[1030145450, 1030145452, 1030132117]</data>
   <data key="d9">motorway</data>
   <data key="d10">['2', '3']</data>
-  <data key="d11">['120', '100']</data>
+  <data key="d11">['100', '120']</data>
   <data key="d12">Ruta 5 Sur</data>
   <data key="d13">True</data>
   <data key="d14">5</data>
@@ -22153,7 +22153,7 @@
 <edge source="726964992" target="4927641472" id="0">
   <data key="d8">[1030068070, 58675047]</data>
   <data key="d9">residential</data>
-  <data key="d10">['1', '2']</data>
+  <data key="d10">['2', '1']</data>
   <data key="d13">False</data>
   <data key="d15">False</data>
   <data key="d16">387.15618188572654</data>
@@ -22198,7 +22198,7 @@
 <edge source="4927641472" target="726964992" id="0">
   <data key="d8">[1030068070, 58675047]</data>
   <data key="d9">residential</data>
-  <data key="d10">['1', '2']</data>
+  <data key="d10">['2', '1']</data>
   <data key="d13">False</data>
   <data key="d15">True</data>
   <data key="d16">387.1561818857265</data>
@@ -22757,7 +22757,7 @@
   <data key="d10">2</data>
   <data key="d12">['Ruta I-90-H', 'Paso Superior El Tambo', 'Camino La Paloma']</data>
   <data key="d13">False</data>
-  <data key="d14">['I-90-H', 'I-181']</data>
+  <data key="d14">['I-181', 'I-90-H']</data>
   <data key="d15">[False, True]</data>
   <data key="d16">186.7248184418369</data>
   <data key="d17">LINESTRING (319955.6164911367 6174965.0111134155, 319973.98822618136 6174948.824948336, 320000.908513151 6174925.448622471, 320031.47331793513 6174898.281843079, 320076.2237845918 6174855.845907773, 320093.1071607986 6174838.754096985)</data>
@@ -22791,7 +22791,7 @@
   <data key="d10">2</data>
   <data key="d12">['Ruta I-90-H', 'Paso Superior El Tambo', 'Camino La Paloma']</data>
   <data key="d13">False</data>
-  <data key="d14">['I-90-H', 'I-181']</data>
+  <data key="d14">['I-181', 'I-90-H']</data>
   <data key="d15">[False, True]</data>
   <data key="d16">186.7248184418369</data>
   <data key="d17">LINESTRING (320093.1071607986 6174838.754096985, 320076.2237845918 6174855.845907773, 320031.47331793513 6174898.281843079, 320000.908513151 6174925.448622471, 319973.98822618136 6174948.824948336, 319955.6164911367 6174965.0111134155)</data>
@@ -22901,7 +22901,7 @@
   <data key="d8">[565635977, 1030068074, 1030068075, 456445294, 1030132150]</data>
   <data key="d9">motorway</data>
   <data key="d10">['2', '3']</data>
-  <data key="d11">['120', '100']</data>
+  <data key="d11">['100', '120']</data>
   <data key="d12">Ruta 5 Sur</data>
   <data key="d13">True</data>
   <data key="d14">5</data>
@@ -23564,7 +23564,7 @@
   <data key="d8">[68520192, 700771004, 700770982]</data>
   <data key="d9">motorway</data>
   <data key="d10">3</data>
-  <data key="d11">['120', '100']</data>
+  <data key="d11">['100', '120']</data>
   <data key="d12">Ruta 5 Sur</data>
   <data key="d13">True</data>
   <data key="d14">5</data>
@@ -24976,7 +24976,7 @@
 </edge>
 <edge source="993209083" target="993209069" id="0">
   <data key="d8">[705652715, 85621132]</data>
-  <data key="d9">['unclassified', 'residential']</data>
+  <data key="d9">['residential', 'unclassified']</data>
   <data key="d10">2</data>
   <data key="d11">30</data>
   <data key="d12">Caletera Ruta 5</data>
@@ -25235,7 +25235,7 @@
 </edge>
 <edge source="993209069" target="993209083" id="0">
   <data key="d8">[705652715, 85621132]</data>
-  <data key="d9">['unclassified', 'residential']</data>
+  <data key="d9">['residential', 'unclassified']</data>
   <data key="d10">2</data>
   <data key="d11">30</data>
   <data key="d12">Caletera Ruta 5</data>
@@ -27323,7 +27323,7 @@
   <data key="d8">[85621162, 93283371]</data>
   <data key="d9">living_street</data>
   <data key="d10">1</data>
-  <data key="d12">['Pasaje 1', 'Pasaje 8']</data>
+  <data key="d12">['Pasaje 8', 'Pasaje 1']</data>
   <data key="d13">False</data>
   <data key="d15">True</data>
   <data key="d16">104.45528561046663</data>
@@ -27386,7 +27386,7 @@
   <data key="d8">[85621162, 93283371]</data>
   <data key="d9">living_street</data>
   <data key="d10">1</data>
-  <data key="d12">['Pasaje 1', 'Pasaje 8']</data>
+  <data key="d12">['Pasaje 8', 'Pasaje 1']</data>
   <data key="d13">False</data>
   <data key="d15">False</data>
   <data key="d16">104.45528561046665</data>
@@ -27642,7 +27642,7 @@
 <edge source="1081369193" target="993209563" id="0">
   <data key="d8">[93282688, 104047434]</data>
   <data key="d9">['living_street', 'residential']</data>
-  <data key="d10">['1', '2']</data>
+  <data key="d10">['2', '1']</data>
   <data key="d12">Pasaje San Santiago</data>
   <data key="d13">False</data>
   <data key="d15">False</data>
@@ -27680,7 +27680,7 @@
 <edge source="993209563" target="1081369193" id="0">
   <data key="d8">[93282688, 104047434]</data>
   <data key="d9">['living_street', 'residential']</data>
-  <data key="d10">['1', '2']</data>
+  <data key="d10">['2', '1']</data>
   <data key="d12">Pasaje San Santiago</data>
   <data key="d13">False</data>
   <data key="d15">True</data>
@@ -28772,7 +28772,7 @@
 </edge>
 <edge source="2519283251" target="11971526148" id="0">
   <data key="d8">[688295336, 104054209]</data>
-  <data key="d9">['unclassified', 'residential']</data>
+  <data key="d9">['residential', 'unclassified']</data>
   <data key="d10">2</data>
   <data key="d12">Los Rulos</data>
   <data key="d13">False</data>
@@ -29935,7 +29935,7 @@
 </edge>
 <edge source="1200820886" target="8856238167" id="0">
   <data key="d8">[957067522, 104053243, 104053212]</data>
-  <data key="d9">['unclassified', 'residential']</data>
+  <data key="d9">['residential', 'unclassified']</data>
   <data key="d13">False</data>
   <data key="d15">[False, True]</data>
   <data key="d16">3551.34081389235</data>
@@ -30777,7 +30777,7 @@
   <data key="d8">[140430728, 713803499]</data>
   <data key="d9">living_street</data>
   <data key="d10">2</data>
-  <data key="d12">['Julio Montt Salamanca', 'El Roble']</data>
+  <data key="d12">['El Roble', 'Julio Montt Salamanca']</data>
   <data key="d13">True</data>
   <data key="d15">False</data>
   <data key="d16">101.57260036392903</data>
@@ -35268,7 +35268,7 @@
 <edge source="1200870799" target="1200870790" id="0">
   <data key="d8">[427742116, 490765086]</data>
   <data key="d9">residential</data>
-  <data key="d12">['El Olivar', 'Los Palacios']</data>
+  <data key="d12">['Los Palacios', 'El Olivar']</data>
   <data key="d13">False</data>
   <data key="d15">[False, True]</data>
   <data key="d16">304.8258391959089</data>
@@ -35845,7 +35845,7 @@
 <edge source="1081381888" target="993210218" id="0">
   <data key="d8">[140432845, 93283038]</data>
   <data key="d9">residential</data>
-  <data key="d12">['Urriola', 'Curalí']</data>
+  <data key="d12">['Curalí', 'Urriola']</data>
   <data key="d13">True</data>
   <data key="d15">False</data>
   <data key="d16">203.15836077213115</data>
@@ -36566,7 +36566,7 @@
   <data key="d8">[85621182, 93282687]</data>
   <data key="d9">residential</data>
   <data key="d10">2</data>
-  <data key="d12">['San Juan', 'San Mateo']</data>
+  <data key="d12">['San Mateo', 'San Juan']</data>
   <data key="d13">False</data>
   <data key="d15">False</data>
   <data key="d16">146.80990534262577</data>
@@ -36670,7 +36670,7 @@
   <data key="d8">[85621182, 93282687]</data>
   <data key="d9">residential</data>
   <data key="d10">2</data>
-  <data key="d12">['San Juan', 'San Mateo']</data>
+  <data key="d12">['San Mateo', 'San Juan']</data>
   <data key="d13">False</data>
   <data key="d15">True</data>
   <data key="d16">146.80990534262577</data>
@@ -37953,7 +37953,7 @@
 <edge source="1081381865" target="1081381771" id="0">
   <data key="d8">[93283021, 812680407]</data>
   <data key="d9">['living_street', 'residential']</data>
-  <data key="d10">['1', '2']</data>
+  <data key="d10">['2', '1']</data>
   <data key="d12">['Juan Rosales', 'Pasaje Río Tumuñán']</data>
   <data key="d13">False</data>
   <data key="d15">True</data>
@@ -37999,7 +37999,7 @@
 <edge source="1081381771" target="1081381865" id="0">
   <data key="d8">[93283021, 812680407]</data>
   <data key="d9">['living_street', 'residential']</data>
-  <data key="d10">['1', '2']</data>
+  <data key="d10">['2', '1']</data>
   <data key="d12">['Juan Rosales', 'Pasaje Río Tumuñán']</data>
   <data key="d13">False</data>
   <data key="d15">False</data>
@@ -41213,7 +41213,7 @@
 </edge>
 <edge source="1136617180" target="9505521809" id="0">
   <data key="d8">[1031353216, 98246517, 98246534, 1031353215]</data>
-  <data key="d9">['unclassified', 'residential']</data>
+  <data key="d9">['residential', 'unclassified']</data>
   <data key="d10">2</data>
   <data key="d12">Caletera 5 Sur</data>
   <data key="d13">False</data>
@@ -41223,7 +41223,7 @@
 </edge>
 <edge source="9505521809" target="1136617180" id="0">
   <data key="d8">[1031353216, 98246517, 98246534, 1031353215]</data>
-  <data key="d9">['unclassified', 'residential']</data>
+  <data key="d9">['residential', 'unclassified']</data>
   <data key="d10">2</data>
   <data key="d12">Caletera 5 Sur</data>
   <data key="d13">False</data>
@@ -43785,7 +43785,7 @@
 <edge source="1170597321" target="8099175771" id="0">
   <data key="d8">[101373423, 101373399]</data>
   <data key="d9">residential</data>
-  <data key="d12">['Las Frutillas', 'La Uva']</data>
+  <data key="d12">['La Uva', 'Las Frutillas']</data>
   <data key="d13">False</data>
   <data key="d15">[False, True]</data>
   <data key="d16">98.62657924940945</data>
@@ -44529,7 +44529,7 @@
 <edge source="1170597303" target="1170597875" id="0">
   <data key="d8">[85621120, 101373434]</data>
   <data key="d9">residential</data>
-  <data key="d12">['Toribio Sotomayor', 'Humberto Díaz']</data>
+  <data key="d12">['Humberto Díaz', 'Toribio Sotomayor']</data>
   <data key="d13">False</data>
   <data key="d15">[False, True]</data>
   <data key="d16">131.06220173428113</data>
@@ -44668,7 +44668,7 @@
 <edge source="8099175771" target="1170597321" id="0">
   <data key="d8">[101373399, 101373423]</data>
   <data key="d9">residential</data>
-  <data key="d12">['Las Frutillas', 'La Uva']</data>
+  <data key="d12">['La Uva', 'Las Frutillas']</data>
   <data key="d13">False</data>
   <data key="d15">[False, True]</data>
   <data key="d16">98.62657924940945</data>
@@ -45444,7 +45444,7 @@
   <data key="d8">[101373419, 560794444]</data>
   <data key="d9">living_street</data>
   <data key="d10">1</data>
-  <data key="d12">['Luis Amesti', 'José Salas']</data>
+  <data key="d12">['José Salas', 'Luis Amesti']</data>
   <data key="d13">False</data>
   <data key="d15">False</data>
   <data key="d16">141.94995771982957</data>
@@ -45501,7 +45501,7 @@
   <data key="d8">[101373419, 560794444]</data>
   <data key="d9">living_street</data>
   <data key="d10">1</data>
-  <data key="d12">['Luis Amesti', 'José Salas']</data>
+  <data key="d12">['José Salas', 'Luis Amesti']</data>
   <data key="d13">False</data>
   <data key="d15">True</data>
   <data key="d16">141.94995771982954</data>
@@ -46111,7 +46111,7 @@
 <edge source="1170597783" target="1170597819" id="0">
   <data key="d8">[101373393, 101373438]</data>
   <data key="d9">living_street</data>
-  <data key="d10">['1', '2']</data>
+  <data key="d10">['2', '1']</data>
   <data key="d12">['Pasaje Pichilemu', 'Pasaje La Lajuela']</data>
   <data key="d13">False</data>
   <data key="d15">True</data>
@@ -46166,8 +46166,8 @@
 <edge source="1170597819" target="1170597783" id="0">
   <data key="d8">[101373393, 101373438]</data>
   <data key="d9">living_street</data>
-  <data key="d10">['1', '2']</data>
-  <data key="d12">['Pasaje La Lajuela', 'Pasaje Pichilemu']</data>
+  <data key="d10">['2', '1']</data>
+  <data key="d12">['Pasaje Pichilemu', 'Pasaje La Lajuela']</data>
   <data key="d13">False</data>
   <data key="d15">False</data>
   <data key="d16">135.37172410518343</data>
@@ -46451,7 +46451,7 @@
   <data key="d8">[101373461, 560794439]</data>
   <data key="d9">living_street</data>
   <data key="d10">1</data>
-  <data key="d12">['Aniceto Vergara', 'Diputado Osvaldo Rengifo']</data>
+  <data key="d12">['Diputado Osvaldo Rengifo', 'Aniceto Vergara']</data>
   <data key="d13">False</data>
   <data key="d15">False</data>
   <data key="d16">67.28613608979892</data>
@@ -47252,7 +47252,7 @@
   <data key="d8">[562664394, 101373466]</data>
   <data key="d9">tertiary</data>
   <data key="d10">2</data>
-  <data key="d12">['Avenida Circunvalación', 'Avenida Circunvalación Poniente']</data>
+  <data key="d12">['Avenida Circunvalación Poniente', 'Avenida Circunvalación']</data>
   <data key="d13">False</data>
   <data key="d15">False</data>
   <data key="d16">31.886281560854517</data>
@@ -47737,7 +47737,7 @@
 <edge source="1170597913" target="11136258070" id="0">
   <data key="d8">[101373403, 101373461]</data>
   <data key="d9">['living_street', 'residential']</data>
-  <data key="d10">['1', '2']</data>
+  <data key="d10">['2', '1']</data>
   <data key="d12">Diputado Osvaldo Rengifo</data>
   <data key="d13">False</data>
   <data key="d15">True</data>
@@ -47765,7 +47765,7 @@
 <edge source="11136258070" target="1170597913" id="0">
   <data key="d8">[101373403, 101373461]</data>
   <data key="d9">['living_street', 'residential']</data>
-  <data key="d10">['1', '2']</data>
+  <data key="d10">['2', '1']</data>
   <data key="d12">Diputado Osvaldo Rengifo</data>
   <data key="d13">False</data>
   <data key="d15">False</data>
@@ -48282,7 +48282,7 @@
 <edge source="1200563142" target="1200564244" id="0">
   <data key="d8">[565628264, 85621193]</data>
   <data key="d9">residential</data>
-  <data key="d10">['1', '2']</data>
+  <data key="d10">['2', '1']</data>
   <data key="d11">30</data>
   <data key="d12">Avelino Barros</data>
   <data key="d13">False</data>
@@ -48377,7 +48377,7 @@
 <edge source="1200564244" target="1200563142" id="0">
   <data key="d8">[565628264, 85621193]</data>
   <data key="d9">residential</data>
-  <data key="d10">['1', '2']</data>
+  <data key="d10">['2', '1']</data>
   <data key="d11">30</data>
   <data key="d12">Avelino Barros</data>
   <data key="d13">False</data>
@@ -48684,7 +48684,7 @@
   <data key="d8">[640441201, 104029958]</data>
   <data key="d9">living_street</data>
   <data key="d10">1</data>
-  <data key="d12">['Pasaje Pedro Gregorio de Elso', 'Pasaje 2']</data>
+  <data key="d12">['Pasaje 2', 'Pasaje Pedro Gregorio de Elso']</data>
   <data key="d13">False</data>
   <data key="d15">True</data>
   <data key="d16">68.7263691897707</data>
@@ -48835,7 +48835,7 @@
   <data key="d8">[104029828, 560809476, 639259039]</data>
   <data key="d9">living_street</data>
   <data key="d10">1</data>
-  <data key="d12">['Pasaje San Mateo', 'Pasaje San Marcos']</data>
+  <data key="d12">['Pasaje San Marcos', 'Pasaje San Mateo']</data>
   <data key="d13">False</data>
   <data key="d15">[False, True]</data>
   <data key="d16">207.05209224229236</data>
@@ -48978,7 +48978,7 @@
 </edge>
 <edge source="1200564987" target="7549872630" id="0">
   <data key="d8">[104029901, 643185286, 641071463]</data>
-  <data key="d9">['unclassified', 'residential']</data>
+  <data key="d9">['residential', 'unclassified']</data>
   <data key="d10">1</data>
   <data key="d12">Profesor Nelson Vergara Silva</data>
   <data key="d13">False</data>
@@ -51524,7 +51524,7 @@
   <data key="d8">[104029871, 560205210, 104029895]</data>
   <data key="d9">living_street</data>
   <data key="d10">1</data>
-  <data key="d12">['Pasaje Chimbarongo', 'Pasaje Pumanque', 'Pasaje Peralillo']</data>
+  <data key="d12">['Pasaje Peralillo', 'Pasaje Chimbarongo', 'Pasaje Pumanque']</data>
   <data key="d13">False</data>
   <data key="d15">[False, True]</data>
   <data key="d16">138.48889162808717</data>
@@ -51543,7 +51543,7 @@
   <data key="d8">[104029895, 560205210, 104029871]</data>
   <data key="d9">living_street</data>
   <data key="d10">1</data>
-  <data key="d12">['Pasaje Chimbarongo', 'Pasaje Pumanque', 'Pasaje Peralillo']</data>
+  <data key="d12">['Pasaje Peralillo', 'Pasaje Chimbarongo', 'Pasaje Pumanque']</data>
   <data key="d13">False</data>
   <data key="d15">[False, True]</data>
   <data key="d16">138.48889162808717</data>
@@ -52806,7 +52806,7 @@
 <edge source="1200564630" target="1200564654" id="0">
   <data key="d8">[104029923, 104029838]</data>
   <data key="d9">living_street</data>
-  <data key="d12">['Pasaje 5 Los Cactus', 'Pasaje 6 Los Pinos']</data>
+  <data key="d12">['Pasaje 6 Los Pinos', 'Pasaje 5 Los Cactus']</data>
   <data key="d13">True</data>
   <data key="d15">False</data>
   <data key="d16">139.69345450334527</data>
@@ -53468,7 +53468,7 @@
 </edge>
 <edge source="7549872630" target="1200564987" id="0">
   <data key="d8">[104029901, 643185286, 641071463]</data>
-  <data key="d9">['unclassified', 'residential']</data>
+  <data key="d9">['residential', 'unclassified']</data>
   <data key="d10">1</data>
   <data key="d12">Profesor Nelson Vergara Silva</data>
   <data key="d13">False</data>
@@ -53807,7 +53807,7 @@
 <edge source="4832670342" target="4832670344" id="0">
   <data key="d8">[491114465, 104037876]</data>
   <data key="d9">living_street</data>
-  <data key="d10">['1', '2']</data>
+  <data key="d10">['2', '1']</data>
   <data key="d12">['Alberto Valenzuela', 'Passaje 5']</data>
   <data key="d13">False</data>
   <data key="d15">True</data>
@@ -53979,8 +53979,8 @@
 <edge source="4832670344" target="4832670342" id="0">
   <data key="d8">[491114465, 104037876]</data>
   <data key="d9">living_street</data>
-  <data key="d10">['1', '2']</data>
-  <data key="d12">['Passaje 5', 'Alberto Valenzuela']</data>
+  <data key="d10">['2', '1']</data>
+  <data key="d12">['Alberto Valenzuela', 'Passaje 5']</data>
   <data key="d13">False</data>
   <data key="d15">False</data>
   <data key="d16">109.80692533783184</data>
@@ -54231,7 +54231,7 @@
   <data key="d8">[639823232, 561848502]</data>
   <data key="d9">residential</data>
   <data key="d10">2</data>
-  <data key="d12">['Marcelino Champagnat', 'Volcán Palomo']</data>
+  <data key="d12">['Volcán Palomo', 'Marcelino Champagnat']</data>
   <data key="d13">False</data>
   <data key="d15">False</data>
   <data key="d16">215.42448464184716</data>
@@ -54526,7 +54526,7 @@
 <edge source="1200752744" target="1200754683" id="0">
   <data key="d8">[104047451, 104047435]</data>
   <data key="d9">['living_street', 'residential']</data>
-  <data key="d12">['Pasaje El Yugo', 'Nacimiento']</data>
+  <data key="d12">['Nacimiento', 'Pasaje El Yugo']</data>
   <data key="d13">False</data>
   <data key="d15">[False, True]</data>
   <data key="d16">161.22679750025398</data>
@@ -54607,7 +54607,7 @@
 <edge source="1200754683" target="1200752744" id="0">
   <data key="d8">[104047435, 104047451]</data>
   <data key="d9">['living_street', 'residential']</data>
-  <data key="d12">['Pasaje El Yugo', 'Nacimiento']</data>
+  <data key="d12">['Nacimiento', 'Pasaje El Yugo']</data>
   <data key="d13">False</data>
   <data key="d15">[False, True]</data>
   <data key="d16">161.22679750025398</data>
@@ -54969,7 +54969,7 @@
   <data key="d8">[644513772, 104047582]</data>
   <data key="d9">['living_street', 'residential']</data>
   <data key="d10">2</data>
-  <data key="d12">['Maite Allamand', 'Pasaje Maite Allamand']</data>
+  <data key="d12">['Pasaje Maite Allamand', 'Maite Allamand']</data>
   <data key="d13">False</data>
   <data key="d15">True</data>
   <data key="d16">94.4006951928462</data>
@@ -55617,7 +55617,7 @@
   <data key="d8">[639823232, 561848502]</data>
   <data key="d9">residential</data>
   <data key="d10">2</data>
-  <data key="d12">['Marcelino Champagnat', 'Volcán Palomo']</data>
+  <data key="d12">['Volcán Palomo', 'Marcelino Champagnat']</data>
   <data key="d13">False</data>
   <data key="d15">True</data>
   <data key="d16">215.4244846418472</data>
@@ -56410,7 +56410,7 @@
   <data key="d8">[644513772, 104047582]</data>
   <data key="d9">['living_street', 'residential']</data>
   <data key="d10">2</data>
-  <data key="d12">['Maite Allamand', 'Pasaje Maite Allamand']</data>
+  <data key="d12">['Pasaje Maite Allamand', 'Maite Allamand']</data>
   <data key="d13">False</data>
   <data key="d15">False</data>
   <data key="d16">94.4006951928462</data>
@@ -57288,7 +57288,7 @@
 </edge>
 <edge source="8856238167" target="1200820886" id="0">
   <data key="d8">[957067522, 104053243, 104053212]</data>
-  <data key="d9">['unclassified', 'residential']</data>
+  <data key="d9">['residential', 'unclassified']</data>
   <data key="d13">False</data>
   <data key="d15">[False, True]</data>
   <data key="d16">3551.34081389235</data>
@@ -58639,7 +58639,7 @@
 <edge source="1200870790" target="1200870799" id="0">
   <data key="d8">[427742116, 490765086]</data>
   <data key="d9">residential</data>
-  <data key="d12">['El Olivar', 'Los Palacios']</data>
+  <data key="d12">['Los Palacios', 'El Olivar']</data>
   <data key="d13">False</data>
   <data key="d15">[False, True]</data>
   <data key="d16">304.8258391959089</data>
@@ -60235,9 +60235,9 @@
   <data key="d8">[1111250473, 28597594]</data>
   <data key="d9">unclassified</data>
   <data key="d10">2</data>
-  <data key="d12">['Ruta I-1275', 'Ruta I-275']</data>
+  <data key="d12">['Ruta I-275', 'Ruta I-1275']</data>
   <data key="d13">False</data>
-  <data key="d14">['I-275', 'I-1275']</data>
+  <data key="d14">['I-1275', 'I-275']</data>
   <data key="d15">[False, True]</data>
   <data key="d16">238.23919659545666</data>
   <data key="d17">LINESTRING (322113.441241502 6168429.990973085, 322090.15331198886 6168349.723343125, 322074.04999872216 6168300.361148877, 322059.9336678566 6168265.97142545, 322056.02468028746 6168257.929763837, 322050.97282875737 6168252.07406564, 322045.99300971645 6168248.671811442, 322039.74663948466 6168247.209041172, 322033.8271400179 6168247.827379681, 322028.122131411 6168250.169614855, 322020.64576531533 6168255.417999094, 322009.4575930878 6168265.254940806)</data>
@@ -60305,9 +60305,9 @@
   <data key="d8">[1111250473, 28597594]</data>
   <data key="d9">unclassified</data>
   <data key="d10">2</data>
-  <data key="d12">['Ruta I-1275', 'Ruta I-275']</data>
+  <data key="d12">['Ruta I-275', 'Ruta I-1275']</data>
   <data key="d13">False</data>
-  <data key="d14">['I-275', 'I-1275']</data>
+  <data key="d14">['I-1275', 'I-275']</data>
   <data key="d15">[False, True]</data>
   <data key="d16">238.23919659545663</data>
   <data key="d17">LINESTRING (322009.4575930878 6168265.254940806, 322020.64576531533 6168255.417999094, 322028.122131411 6168250.169614855, 322033.8271400179 6168247.827379681, 322039.74663948466 6168247.209041172, 322045.99300971645 6168248.671811442, 322050.97282875737 6168252.07406564, 322056.02468028746 6168257.929763837, 322059.9336678566 6168265.97142545, 322074.04999872216 6168300.361148877, 322090.15331198886 6168349.723343125, 322113.441241502 6168429.990973085)</data>
@@ -62999,7 +62999,7 @@
   <data key="d8">[560809481, 203426777]</data>
   <data key="d9">living_street</data>
   <data key="d10">1</data>
-  <data key="d12">['Pasaje Regidora Blanca Venezuela', 'Pasaje Regidor Miguel Ángel Aguilera']</data>
+  <data key="d12">['Pasaje Regidor Miguel Ángel Aguilera', 'Pasaje Regidora Blanca Venezuela']</data>
   <data key="d13">False</data>
   <data key="d15">True</data>
   <data key="d16">50.91721082921314</data>
@@ -63084,7 +63084,7 @@
   <data key="d8">[244632681, 563529562]</data>
   <data key="d9">residential</data>
   <data key="d10">2</data>
-  <data key="d12">['Doctor Fernando Baquedano Álvarez', 'Rosa Markmann de González Videla']</data>
+  <data key="d12">['Rosa Markmann de González Videla', 'Doctor Fernando Baquedano Álvarez']</data>
   <data key="d13">False</data>
   <data key="d15">False</data>
   <data key="d16">234.05267802921423</data>
@@ -63372,7 +63372,7 @@
 </edge>
 <edge source="4527451938" target="4527451910" id="0">
   <data key="d8">[679640754, 28598163]</data>
-  <data key="d9">['unclassified', 'residential']</data>
+  <data key="d9">['residential', 'unclassified']</data>
   <data key="d10">2</data>
   <data key="d12">Ruta I-255</data>
   <data key="d13">False</data>
@@ -64315,7 +64315,7 @@
 </edge>
 <edge source="10261563652" target="2343330510" id="0">
   <data key="d8">[225568073, 926195270]</data>
-  <data key="d9">['unclassified', 'residential']</data>
+  <data key="d9">['residential', 'unclassified']</data>
   <data key="d12">Unión Americana</data>
   <data key="d13">False</data>
   <data key="d15">True</data>
@@ -64462,7 +64462,7 @@
   <data key="d8">[490765075, 244632781]</data>
   <data key="d9">residential</data>
   <data key="d10">2</data>
-  <data key="d12">['Alejando Isbej Sahuri', 'José Arduengo']</data>
+  <data key="d12">['José Arduengo', 'Alejando Isbej Sahuri']</data>
   <data key="d13">False</data>
   <data key="d15">True</data>
   <data key="d16">65.96429334186715</data>
@@ -64692,7 +64692,7 @@
   <data key="d8">[560802220, 244632781]</data>
   <data key="d9">residential</data>
   <data key="d10">2</data>
-  <data key="d12">['Antonio Bouchon F.', 'José Arduengo']</data>
+  <data key="d12">['José Arduengo', 'Antonio Bouchon F.']</data>
   <data key="d13">False</data>
   <data key="d15">[False, True]</data>
   <data key="d16">108.05213157576324</data>
@@ -64720,7 +64720,7 @@
   <data key="d8">[490765075, 244632781]</data>
   <data key="d9">residential</data>
   <data key="d10">2</data>
-  <data key="d12">['Alejando Isbej Sahuri', 'José Arduengo']</data>
+  <data key="d12">['José Arduengo', 'Alejando Isbej Sahuri']</data>
   <data key="d13">False</data>
   <data key="d15">False</data>
   <data key="d16">65.96429334186716</data>
@@ -65009,7 +65009,7 @@
 </edge>
 <edge source="11971526148" target="2519283251" id="0">
   <data key="d8">[688295336, 104054209]</data>
-  <data key="d9">['unclassified', 'residential']</data>
+  <data key="d9">['residential', 'unclassified']</data>
   <data key="d10">2</data>
   <data key="d12">Los Rulos</data>
   <data key="d13">False</data>
@@ -65932,7 +65932,7 @@
 </edge>
 <edge source="3046512737" target="7678581665" id="0">
   <data key="d8">[970787048, 822365008, 970787047, 28597863]</data>
-  <data key="d9">['tertiary', 'residential']</data>
+  <data key="d9">['residential', 'tertiary']</data>
   <data key="d12">Ruta I-45</data>
   <data key="d13">False</data>
   <data key="d14">I-45</data>
@@ -65961,7 +65961,7 @@
 </edge>
 <edge source="7678581665" target="3046512737" id="0">
   <data key="d8">[822365008, 970787048, 28597863, 970787047]</data>
-  <data key="d9">['tertiary', 'residential']</data>
+  <data key="d9">['residential', 'tertiary']</data>
   <data key="d12">Ruta I-45</data>
   <data key="d13">False</data>
   <data key="d14">I-45</data>
@@ -65994,7 +65994,7 @@
 <edge source="7658008778" target="7672327437" id="0">
   <data key="d8">[820103138, 820103139, 821707166, 821707203, 821707202, 821707165, 821746216, 821746215, 821707190, 821707191, 820103133, 820103134, 820103135]</data>
   <data key="d9">unclassified</data>
-  <data key="d12">['Camino Cordillerano El Azufre', 'Camino Cordillerano El Azufre - Los Maitenes', 'Puente del Azufre']</data>
+  <data key="d12">['Camino Cordillerano El Azufre', 'Puente del Azufre', 'Camino Cordillerano El Azufre - Los Maitenes']</data>
   <data key="d13">False</data>
   <data key="d15">[False, True]</data>
   <data key="d16">22578.617809596</data>
@@ -69919,7 +69919,7 @@
 </edge>
 <edge source="4527478991" target="8856297844" id="0">
   <data key="d8">[926196701, 957074628, 244854333, 28597807]</data>
-  <data key="d9">['unclassified', 'residential']</data>
+  <data key="d9">['residential', 'unclassified']</data>
   <data key="d12">Ruta I-301</data>
   <data key="d13">False</data>
   <data key="d14">I-301</data>
@@ -69947,7 +69947,7 @@
 </edge>
 <edge source="8856297844" target="4527478991" id="0">
   <data key="d8">[244854333, 957074628, 926196701, 28597807]</data>
-  <data key="d9">['unclassified', 'residential']</data>
+  <data key="d9">['residential', 'unclassified']</data>
   <data key="d12">Ruta I-301</data>
   <data key="d13">False</data>
   <data key="d14">I-301</data>
@@ -70495,7 +70495,7 @@
 </edge>
 <edge source="4527558718" target="9749804164" id="0">
   <data key="d8">[679640755, 244854973]</data>
-  <data key="d9">['unclassified', 'residential']</data>
+  <data key="d9">['residential', 'unclassified']</data>
   <data key="d10">2</data>
   <data key="d13">False</data>
   <data key="d15">True</data>
@@ -70536,7 +70536,7 @@
 </edge>
 <edge source="9749804164" target="4527558718" id="0">
   <data key="d8">[679640755, 244854973]</data>
-  <data key="d9">['unclassified', 'residential']</data>
+  <data key="d9">['residential', 'unclassified']</data>
   <data key="d10">2</data>
   <data key="d13">False</data>
   <data key="d15">False</data>
@@ -71050,7 +71050,7 @@
   <data key="d8">[867573304, 694014903]</data>
   <data key="d9">residential</data>
   <data key="d10">2</data>
-  <data key="d12">['Emilio Ávila Aguilera', 'Luis Silva Córdova']</data>
+  <data key="d12">['Luis Silva Córdova', 'Emilio Ávila Aguilera']</data>
   <data key="d13">False</data>
   <data key="d15">True</data>
   <data key="d16">129.3599371453661</data>
@@ -71137,7 +71137,7 @@
   <data key="d8">[867573304, 694014903]</data>
   <data key="d9">residential</data>
   <data key="d10">2</data>
-  <data key="d12">['Emilio Ávila Aguilera', 'Luis Silva Córdova']</data>
+  <data key="d12">['Luis Silva Córdova', 'Emilio Ávila Aguilera']</data>
   <data key="d13">False</data>
   <data key="d15">False</data>
   <data key="d16">129.3599371453661</data>
@@ -71505,7 +71505,7 @@
 <edge source="6515951095" target="6515951088" id="0">
   <data key="d8">[867573306, 694014903]</data>
   <data key="d9">residential</data>
-  <data key="d12">['Mario Albarrán', 'Luis Silva Córdova']</data>
+  <data key="d12">['Luis Silva Córdova', 'Mario Albarrán']</data>
   <data key="d13">False</data>
   <data key="d15">True</data>
   <data key="d16">123.33690879408724</data>
@@ -71717,7 +71717,7 @@
 <edge source="5358007420" target="5358007419" id="0">
   <data key="d8">[1232298094, 555325639]</data>
   <data key="d9">['living_street', 'residential']</data>
-  <data key="d12">['El Roble', 'Pasaje El Geranio']</data>
+  <data key="d12">['Pasaje El Geranio', 'El Roble']</data>
   <data key="d13">False</data>
   <data key="d15">True</data>
   <data key="d16">85.59931632691787</data>
@@ -71966,7 +71966,7 @@
 <edge source="5358007419" target="5358007420" id="0">
   <data key="d8">[1232298094, 555325639]</data>
   <data key="d9">['living_street', 'residential']</data>
-  <data key="d12">['El Roble', 'Pasaje El Geranio']</data>
+  <data key="d12">['Pasaje El Geranio', 'El Roble']</data>
   <data key="d13">False</data>
   <data key="d15">False</data>
   <data key="d16">85.59931632691787</data>
@@ -78169,7 +78169,7 @@
 <edge source="7672327437" target="7658008778" id="0">
   <data key="d8">[821707202, 821707203, 820103138, 820103139, 821746215, 821746216, 820103133, 820103134, 821707190, 821707191, 821707165, 821707166, 820103135]</data>
   <data key="d9">unclassified</data>
-  <data key="d12">['Camino Cordillerano El Azufre', 'Camino Cordillerano El Azufre - Los Maitenes', 'Puente del Azufre']</data>
+  <data key="d12">['Camino Cordillerano El Azufre', 'Puente del Azufre', 'Camino Cordillerano El Azufre - Los Maitenes']</data>
   <data key="d13">False</data>
   <data key="d15">[False, True]</data>
   <data key="d16">22578.617809596</data>
@@ -78505,7 +78505,7 @@
 </edge>
 <edge source="8497141154" target="8597135374" id="0">
   <data key="d8">[914724153, 679639323, 28597533, 28598167]</data>
-  <data key="d9">['unclassified', 'tertiary']</data>
+  <data key="d9">['tertiary', 'unclassified']</data>
   <data key="d12">Ruta I-309</data>
   <data key="d13">False</data>
   <data key="d14">I-309</data>
@@ -78515,7 +78515,7 @@
 </edge>
 <edge source="8597135374" target="8497141154" id="0">
   <data key="d8">[914724153, 679639323, 28597533, 28598167]</data>
-  <data key="d9">['unclassified', 'tertiary']</data>
+  <data key="d9">['tertiary', 'unclassified']</data>
   <data key="d12">Ruta I-309</data>
   <data key="d13">False</data>
   <data key="d14">I-309</data>
@@ -79965,7 +79965,7 @@
   <data key="d8">[244632681, 563529562]</data>
   <data key="d9">residential</data>
   <data key="d10">2</data>
-  <data key="d12">['Doctor Fernando Baquedano Álvarez', 'Rosa Markmann de González Videla']</data>
+  <data key="d12">['Rosa Markmann de González Videla', 'Doctor Fernando Baquedano Álvarez']</data>
   <data key="d13">False</data>
   <data key="d15">True</data>
   <data key="d16">234.05267802921415</data>
@@ -81370,7 +81370,7 @@
 <edge source="9289093426" target="9289093429" id="1">
   <data key="d8">[1232298096, 1006847831, 1232298095]</data>
   <data key="d9">living_street</data>
-  <data key="d12">['Pasaje La Petunia', 'Pasaje El Nardo', 'Pasaje El Iris']</data>
+  <data key="d12">['Pasaje El Nardo', 'Pasaje La Petunia', 'Pasaje El Iris']</data>
   <data key="d13">False</data>
   <data key="d15">False</data>
   <data key="d16">126.22469641164834</data>
@@ -81475,7 +81475,7 @@
 <edge source="9289093429" target="9289093426" id="1">
   <data key="d8">[1232298096, 1232298095, 1006847831]</data>
   <data key="d9">living_street</data>
-  <data key="d12">['Pasaje El Iris', 'Pasaje El Nardo', 'Pasaje La Petunia']</data>
+  <data key="d12">['Pasaje El Nardo', 'Pasaje La Petunia', 'Pasaje El Iris']</data>
   <data key="d13">False</data>
   <data key="d15">True</data>
   <data key="d16">126.22469641164834</data>

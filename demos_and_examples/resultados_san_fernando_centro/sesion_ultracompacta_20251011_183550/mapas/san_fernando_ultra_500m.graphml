@@ -1,0 +1,2435 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d16" for="edge" attr.name="geometry" attr.type="string"/>
+<key id="d15" for="edge" attr.name="length" attr.type="string"/>
+<key id="d14" for="edge" attr.name="reversed" attr.type="string"/>
+<key id="d13" for="edge" attr.name="oneway" attr.type="string"/>
+<key id="d12" for="edge" attr.name="name" attr.type="string"/>
+<key id="d11" for="edge" attr.name="maxspeed" attr.type="string"/>
+<key id="d10" for="edge" attr.name="lanes" attr.type="string"/>
+<key id="d9" for="edge" attr.name="highway" attr.type="string"/>
+<key id="d8" for="edge" attr.name="osmid" attr.type="string"/>
+<key id="d7" for="node" attr.name="highway" attr.type="string"/>
+<key id="d6" for="node" attr.name="street_count" attr.type="string"/>
+<key id="d5" for="node" attr.name="x" attr.type="string"/>
+<key id="d4" for="node" attr.name="y" attr.type="string"/>
+<key id="d3" for="graph" attr.name="simplified" attr.type="string"/>
+<key id="d2" for="graph" attr.name="crs" attr.type="string"/>
+<key id="d1" for="graph" attr.name="created_with" attr.type="string"/>
+<key id="d0" for="graph" attr.name="created_date" attr.type="string"/>
+<graph edgedefault="directed"><data key="d0">2025-10-11 18:36:22</data>
+<data key="d1">OSMnx 2.0.6</data>
+<data key="d2">EPSG:32719</data>
+<data key="d3">True</data>
+<node id="858153302">
+  <data key="d4">6171123.770535133</data>
+  <data key="d5">317998.0162518675</data>
+  <data key="d6">4</data>
+</node>
+<node id="8660752581">
+  <data key="d4">6171213.99716262</data>
+  <data key="d5">318022.72521648643</data>
+  <data key="d6">3</data>
+</node>
+<node id="858153717">
+  <data key="d4">6171280.01717829</data>
+  <data key="d5">318040.86302796815</data>
+  <data key="d6">4</data>
+</node>
+<node id="5397476678">
+  <data key="d4">6171256.814489849</data>
+  <data key="d5">318056.0017722773</data>
+  <data key="d6">3</data>
+</node>
+<node id="1538624956">
+  <data key="d4">6171288.687379459</data>
+  <data key="d5">318043.35377181007</data>
+  <data key="d6">4</data>
+</node>
+<node id="860582894">
+  <data key="d4">6171125.708738064</data>
+  <data key="d5">317989.9395564403</data>
+  <data key="d6">4</data>
+</node>
+<node id="993210035">
+  <data key="d4">6170983.690991368</data>
+  <data key="d5">317951.28346753656</data>
+  <data key="d6">4</data>
+</node>
+<node id="860583028">
+  <data key="d4">6170896.181917051</data>
+  <data key="d5">317796.89894719166</data>
+  <data key="d6">4</data>
+</node>
+<node id="993210429">
+  <data key="d4">6170931.003856538</data>
+  <data key="d5">317661.91834894917</data>
+  <data key="d6">4</data>
+</node>
+<node id="993210030">
+  <data key="d4">6171017.7769748485</data>
+  <data key="d5">317834.0364298631</data>
+  <data key="d6">4</data>
+</node>
+<node id="860583112">
+  <data key="d4">6170866.332949994</data>
+  <data key="d5">317919.11736921384</data>
+  <data key="d6">4</data>
+</node>
+<node id="1200753704">
+  <data key="d4">6170857.767395484</data>
+  <data key="d5">317916.87258229696</data>
+  <data key="d6">4</data>
+</node>
+<node id="993210017">
+  <data key="d4">6171221.271646423</data>
+  <data key="d5">317184.8428406146</data>
+  <data key="d6">4</data>
+</node>
+<node id="1200656194">
+  <data key="d4">6171164.899059491</data>
+  <data key="d5">317169.88832674286</data>
+  <data key="d6">3</data>
+</node>
+<node id="993210018">
+  <data key="d4">6171175.60142936</data>
+  <data key="d5">317316.8414630443</data>
+  <data key="d6">4</data>
+</node>
+<node id="993210072">
+  <data key="d4">6171307.720031358</data>
+  <data key="d5">317351.3071773456</data>
+  <data key="d6">4</data>
+</node>
+<node id="993210020">
+  <data key="d4">6171133.9472604925</data>
+  <data key="d5">317449.4660174444</data>
+  <data key="d6">4</data>
+</node>
+<node id="1200752871">
+  <data key="d4">6170991.514308678</data>
+  <data key="d5">317407.3391504291</data>
+  <data key="d6">4</data>
+</node>
+<node id="993210024">
+  <data key="d4">6171092.523680329</data>
+  <data key="d5">317567.9896585581</data>
+  <data key="d6">4</data>
+</node>
+<node id="8609047548">
+  <data key="d4">6171225.234905314</data>
+  <data key="d5">317603.8691603707</data>
+  <data key="d6">4</data>
+  <data key="d7">traffic_signals</data>
+</node>
+<node id="993210026">
+  <data key="d4">6171056.554148653</data>
+  <data key="d5">317699.28835991165</data>
+  <data key="d6">4</data>
+</node>
+<node id="993210083">
+  <data key="d4">6171149.747593435</data>
+  <data key="d5">317877.4494004344</data>
+  <data key="d6">4</data>
+</node>
+<node id="993210037">
+  <data key="d4">6170981.145431009</data>
+  <data key="d5">317960.06940092467</data>
+  <data key="d6">4</data>
+</node>
+<node id="993210066">
+  <data key="d4">6171393.727796958</data>
+  <data key="d5">317089.80580166064</data>
+  <data key="d6">4</data>
+</node>
+<node id="993210094">
+  <data key="d4">6171512.91169481</data>
+  <data key="d5">317123.24022929353</data>
+  <data key="d6">4</data>
+</node>
+<node id="1200755426">
+  <data key="d4">6171380.975221466</data>
+  <data key="d5">317126.6731951146</data>
+  <data key="d6">3</data>
+</node>
+<node id="993210068">
+  <data key="d4">6171351.43932276</data>
+  <data key="d5">317218.81321740244</data>
+  <data key="d6">4</data>
+</node>
+<node id="5330419027">
+  <data key="d4">6171292.008156095</data>
+  <data key="d5">317398.51005762885</data>
+  <data key="d6">3</data>
+</node>
+<node id="993210096">
+  <data key="d4">6171426.315348359</data>
+  <data key="d5">317385.33424118324</data>
+  <data key="d6">4</data>
+</node>
+<node id="993210080">
+  <data key="d4">6171187.006237619</data>
+  <data key="d5">317737.673325758</data>
+  <data key="d6">4</data>
+</node>
+<node id="993210110">
+  <data key="d4">6171263.232446369</data>
+  <data key="d5">317916.3363243524</data>
+  <data key="d6">4</data>
+</node>
+<node id="993210130">
+  <data key="d4">6171642.954480473</data>
+  <data key="d5">317162.1141648471</data>
+  <data key="d6">4</data>
+</node>
+<node id="993210095">
+  <data key="d4">6171469.432172588</data>
+  <data key="d5">317251.520084594</data>
+  <data key="d6">4</data>
+</node>
+<node id="993210141">
+  <data key="d4">6171558.847144511</data>
+  <data key="d5">317424.4558619431</data>
+  <data key="d6">4</data>
+</node>
+<node id="993210098">
+  <data key="d4">6171380.767364213</data>
+  <data key="d5">317521.9938576002</data>
+  <data key="d6">4</data>
+</node>
+<node id="5363796246">
+  <data key="d4">6171262.454648084</data>
+  <data key="d5">317487.638545883</data>
+  <data key="d6">4</data>
+  <data key="d7">traffic_signals</data>
+</node>
+<node id="993210099">
+  <data key="d4">6171343.385045094</data>
+  <data key="d5">317639.00896655355</data>
+  <data key="d6">4</data>
+</node>
+<node id="993210144">
+  <data key="d4">6171482.568004886</data>
+  <data key="d5">317681.26042791136</data>
+  <data key="d6">4</data>
+</node>
+<node id="993210106">
+  <data key="d4">6171304.160200693</data>
+  <data key="d5">317772.4029241097</data>
+  <data key="d6">4</data>
+</node>
+<node id="1797749465">
+  <data key="d4">6171280.433974027</data>
+  <data key="d5">317852.79850730876</data>
+  <data key="d6">3</data>
+</node>
+<node id="5408687241">
+  <data key="d4">6171382.358636357</data>
+  <data key="d5">317954.351663208</data>
+  <data key="d6">3</data>
+</node>
+<node id="993210115">
+  <data key="d4">6171233.59736393</data>
+  <data key="d5">318019.0545810114</data>
+  <data key="d6">4</data>
+</node>
+<node id="993210164">
+  <data key="d4">6171778.211051669</data>
+  <data key="d5">317200.38161180704</data>
+  <data key="d6">4</data>
+</node>
+<node id="993210137">
+  <data key="d4">6171599.997238804</data>
+  <data key="d5">317295.5243424386</data>
+  <data key="d6">4</data>
+</node>
+<node id="993210142">
+  <data key="d4">6171517.081602175</data>
+  <data key="d5">317558.8401278642</data>
+  <data key="d6">4</data>
+</node>
+<node id="993210167">
+  <data key="d4">6171693.441425614</data>
+  <data key="d5">317462.40011003276</data>
+  <data key="d6">4</data>
+</node>
+<node id="993210146">
+  <data key="d4">6171444.13503708</data>
+  <data key="d5">317812.0802000225</data>
+  <data key="d6">4</data>
+</node>
+<node id="993210169">
+  <data key="d4">6171614.106299378</data>
+  <data key="d5">317726.35271559225</data>
+  <data key="d6">4</data>
+</node>
+<node id="5397477268">
+  <data key="d4">6171413.514568629</data>
+  <data key="d5">317953.2065538042</data>
+  <data key="d6">4</data>
+  <data key="d7">traffic_signals</data>
+</node>
+<node id="993210166">
+  <data key="d4">6171735.420343128</data>
+  <data key="d5">317331.0186873603</data>
+  <data key="d6">4</data>
+</node>
+<node id="1538609659">
+  <data key="d4">6171685.174866378</data>
+  <data key="d5">317317.85011522786</data>
+  <data key="d6">3</data>
+</node>
+<node id="11064595484">
+  <data key="d4">6171714.449920176</data>
+  <data key="d5">317396.8193138036</data>
+  <data key="d6">3</data>
+</node>
+<node id="993210168">
+  <data key="d4">6171650.991061896</data>
+  <data key="d5">317593.596781819</data>
+  <data key="d6">4</data>
+</node>
+<node id="1538600402">
+  <data key="d4">6171690.045519672</data>
+  <data key="d5">317748.95608777483</data>
+  <data key="d6">3</data>
+</node>
+<node id="1538600462">
+  <data key="d4">6171624.933467161</data>
+  <data key="d5">317687.3759538939</data>
+  <data key="d6">3</data>
+</node>
+<node id="993210373">
+  <data key="d4">6170881.245475149</data>
+  <data key="d5">317231.94508513855</data>
+  <data key="d6">4</data>
+</node>
+<node id="993210439">
+  <data key="d4">6170845.475294462</data>
+  <data key="d5">317363.5414323242</data>
+  <data key="d6">4</data>
+</node>
+<node id="993210374">
+  <data key="d4">6171016.489466665</data>
+  <data key="d5">317272.3845372483</data>
+  <data key="d6">4</data>
+</node>
+<node id="1200753414">
+  <data key="d4">6171023.651540289</data>
+  <data key="d5">317274.34450767876</data>
+  <data key="d6">4</data>
+</node>
+<node id="1200754134">
+  <data key="d4">6170984.373363365</data>
+  <data key="d5">317405.3236132794</data>
+  <data key="d6">4</data>
+</node>
+<node id="993210387">
+  <data key="d4">6171049.562430343</data>
+  <data key="d5">317136.86525664385</data>
+  <data key="d6">4</data>
+</node>
+<node id="993210396">
+  <data key="d4">6170918.851863416</data>
+  <data key="d5">317100.7150456384</data>
+  <data key="d6">4</data>
+</node>
+<node id="1200778886">
+  <data key="d4">6170837.20982258</data>
+  <data key="d5">317077.11248254095</data>
+  <data key="d6">3</data>
+</node>
+<node id="993210426">
+  <data key="d4">6170961.362788952</data>
+  <data key="d5">317530.8419507114</data>
+  <data key="d6">4</data>
+</node>
+<node id="8645412836">
+  <data key="d4">6171012.759575265</data>
+  <data key="d5">317545.01535948494</data>
+  <data key="d6">3</data>
+</node>
+<node id="5363795924">
+  <data key="d4">6170947.254260252</data>
+  <data key="d5">317590.18809481437</data>
+  <data key="d6">3</data>
+</node>
+<node id="1200754702">
+  <data key="d4">6170923.654589478</data>
+  <data key="d5">317660.02603396476</data>
+  <data key="d6">4</data>
+</node>
+<node id="993210440">
+  <data key="d4">6170818.0916175535</data>
+  <data key="d5">317485.01503903116</data>
+  <data key="d6">4</data>
+</node>
+<node id="1200754244">
+  <data key="d4">6170954.897536488</data>
+  <data key="d5">317528.7671231042</data>
+  <data key="d6">4</data>
+</node>
+<node id="1200753438">
+  <data key="d4">6171057.214727479</data>
+  <data key="d5">317138.9255639921</data>
+  <data key="d6">4</data>
+</node>
+<node id="1538586296">
+  <data key="d4">6171178.682370516</data>
+  <data key="d5">317120.6039164462</data>
+  <data key="d6">3</data>
+</node>
+<node id="1200752760">
+  <data key="d4">6171422.175474005</data>
+  <data key="d5">317140.2666810502</data>
+  <data key="d6">1</data>
+</node>
+<node id="1200753874">
+  <data key="d4">6171045.540790199</data>
+  <data key="d5">317186.58928816713</data>
+  <data key="d6">3</data>
+</node>
+<node id="4788405185">
+  <data key="d4">6171068.831060779</data>
+  <data key="d5">317092.8503693491</data>
+  <data key="d6">3</data>
+</node>
+<node id="1200753492">
+  <data key="d4">6170855.688245998</data>
+  <data key="d5">317925.6767621238</data>
+  <data key="d6">4</data>
+</node>
+<node id="1200754409">
+  <data key="d4">6170864.065968737</data>
+  <data key="d5">317927.9619571236</data>
+  <data key="d6">4</data>
+</node>
+<node id="1200753673">
+  <data key="d4">6171120.808192974</data>
+  <data key="d5">317205.98807434045</data>
+  <data key="d6">1</data>
+</node>
+<node id="1200753805">
+  <data key="d4">6171320.180552162</data>
+  <data key="d5">317067.62934572017</data>
+  <data key="d6">3</data>
+</node>
+<node id="1200755433">
+  <data key="d4">6170888.855117826</data>
+  <data key="d5">317794.4555201384</data>
+  <data key="d6">4</data>
+</node>
+<node id="1538586300">
+  <data key="d4">6171191.099645282</data>
+  <data key="d5">317124.0383377118</data>
+  <data key="d6">3</data>
+</node>
+<node id="1538600484">
+  <data key="d4">6171700.7219118085</data>
+  <data key="d5">317706.8251133498</data>
+  <data key="d6">3</data>
+</node>
+<node id="5397477293">
+  <data key="d4">6171710.4233455835</data>
+  <data key="d5">317756.04330708773</data>
+  <data key="d6">4</data>
+</node>
+<node id="1538600459">
+  <data key="d4">6171635.895804663</data>
+  <data key="d5">317647.9467533742</data>
+  <data key="d6">3</data>
+</node>
+<node id="8127803819">
+  <data key="d4">6171726.543542143</data>
+  <data key="d5">317671.45284089283</data>
+  <data key="d6">3</data>
+</node>
+<node id="8127803820">
+  <data key="d4">6171715.582717205</data>
+  <data key="d5">317710.9649459433</data>
+  <data key="d6">3</data>
+</node>
+<node id="1538609581">
+  <data key="d4">6171743.974994545</data>
+  <data key="d5">317406.36835803534</data>
+  <data key="d6">3</data>
+</node>
+<node id="1538609628">
+  <data key="d4">6171707.295341349</data>
+  <data key="d5">317256.37670088944</data>
+  <data key="d6">1</data>
+</node>
+<node id="1538624886">
+  <data key="d4">6171298.031425519</data>
+  <data key="d5">318036.66382616083</data>
+  <data key="d6">4</data>
+</node>
+<node id="1538624896">
+  <data key="d4">6171290.558266597</data>
+  <data key="d5">318034.67261518346</data>
+  <data key="d6">4</data>
+</node>
+<node id="5397477280">
+  <data key="d4">6171417.928496612</data>
+  <data key="d5">317959.3048571534</data>
+  <data key="d6">5</data>
+  <data key="d7">traffic_signals</data>
+</node>
+<node id="1797749474">
+  <data key="d4">6171331.042208381</data>
+  <data key="d5">317866.4025039436</data>
+  <data key="d6">1</data>
+  <data key="d7">turning_circle</data>
+</node>
+<node id="4788405184">
+  <data key="d4">6171127.629135849</data>
+  <data key="d5">317108.13252325944</data>
+  <data key="d6">1</data>
+</node>
+<node id="8604416208">
+  <data key="d4">6171317.061054786</data>
+  <data key="d5">317406.8987694848</data>
+  <data key="d6">3</data>
+</node>
+<node id="5397476677">
+  <data key="d4">6171248.3849280095</data>
+  <data key="d5">318032.4552373906</data>
+  <data key="d6">3</data>
+</node>
+<node id="5397476685">
+  <data key="d4">6171557.721897554</data>
+  <data key="d5">317855.0128755786</data>
+  <data key="d6">5</data>
+</node>
+<node id="5397477242">
+  <data key="d4">6171568.120170023</data>
+  <data key="d5">317830.29671919654</data>
+  <data key="d6">3</data>
+</node>
+<node id="5397476701">
+  <data key="d4">6171641.120636264</data>
+  <data key="d5">317801.6960078598</data>
+  <data key="d6">3</data>
+</node>
+<node id="5397477241">
+  <data key="d4">6171584.440652028</data>
+  <data key="d5">317839.2625307923</data>
+  <data key="d6">3</data>
+</node>
+<node id="5397476709">
+  <data key="d4">6171561.590915367</data>
+  <data key="d5">317862.7370954481</data>
+  <data key="d6">3</data>
+</node>
+<node id="6164820479">
+  <data key="d4">6171644.615426097</data>
+  <data key="d5">317807.3169415409</data>
+  <data key="d6">4</data>
+</node>
+<node id="5397477276">
+  <data key="d4">6171404.889788616</data>
+  <data key="d5">317959.2309661514</data>
+  <data key="d6">4</data>
+  <data key="d7">traffic_signals</data>
+</node>
+<node id="5458177853">
+  <data key="d4">6171383.435743945</data>
+  <data key="d5">317972.4453078817</data>
+  <data key="d6">3</data>
+  <data key="d7">give_way</data>
+</node>
+<node id="5397477295">
+  <data key="d4">6171723.724277316</data>
+  <data key="d5">317755.9098912004</data>
+  <data key="d6">4</data>
+</node>
+<node id="5397477298">
+  <data key="d4">6171745.784774231</data>
+  <data key="d5">317741.3886911444</data>
+  <data key="d6">3</data>
+</node>
+<node id="5397477299">
+  <data key="d4">6171742.188751917</data>
+  <data key="d5">317735.13648915506</data>
+  <data key="d6">4</data>
+</node>
+<node id="8127803821">
+  <data key="d4">6171760.659335636</data>
+  <data key="d5">317660.03439948184</data>
+  <data key="d6">3</data>
+</node>
+<node id="8127803822">
+  <data key="d4">6171747.815894311</data>
+  <data key="d5">317656.9194208781</data>
+  <data key="d6">1</data>
+</node>
+<node id="8604416206">
+  <data key="d4">6171314.761602854</data>
+  <data key="d5">317414.0744263495</data>
+  <data key="d6">1</data>
+</node>
+<node id="8604416207">
+  <data key="d4">6171318.963829697</data>
+  <data key="d5">317400.98814269947</data>
+  <data key="d6">1</data>
+</node>
+<edge source="858153302" target="8660752581" id="0">
+  <data key="d8">[934498781, 936120206, 936120207]</data>
+  <data key="d9">primary</data>
+  <data key="d10">['3', '2']</data>
+  <data key="d11">30</data>
+  <data key="d12">Avenida Bernardo O'Higgins</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">93.74506644139394</data>
+  <data key="d16">LINESTRING (317998.0162518675 6171123.770535133, 318000.5556588039 6171134.627533013, 318006.1400725475 6171155.363965709, 318022.72521648643 6171213.99716262)</data>
+</edge>
+<edge source="8660752581" target="5397476677" id="0">
+  <data key="d8">934498782</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">30</data>
+  <data key="d12">Avenida Bernardo O'Higgins</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">35.80818501105215</data>
+</edge>
+<edge source="8660752581" target="993210115" id="0">
+  <data key="d8">934345119</data>
+  <data key="d9">primary_link</data>
+  <data key="d10">1</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">19.989298561260828</data>
+  <data key="d16">LINESTRING (318022.72521648643 6171213.99716262, 318021.08717221476 6171221.698538903, 318019.0545810114 6171233.59736393)</data>
+</edge>
+<edge source="858153717" target="5397476678" id="0">
+  <data key="d8">603170253</data>
+  <data key="d9">secondary</data>
+  <data key="d10">2</data>
+  <data key="d11">30</data>
+  <data key="d12">Avenida Manso de Velasco</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">27.73446433333111</data>
+</edge>
+<edge source="858153717" target="1538624956" id="0">
+  <data key="d8">853942851</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">30</data>
+  <data key="d12">Avenida Bernardo O'Higgins</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">9.038546334377934</data>
+</edge>
+<edge source="1538624956" target="1538624886" id="0">
+  <data key="d8">853942850</data>
+  <data key="d9">secondary</data>
+  <data key="d10">2</data>
+  <data key="d11">30</data>
+  <data key="d12">Avenida Manso de Velasco</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">11.50232394999649</data>
+</edge>
+<edge source="860582894" target="858153302" id="0">
+  <data key="d8">936120209</data>
+  <data key="d9">tertiary</data>
+  <data key="d10">2</data>
+  <data key="d12">Cardenal Caro</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">8.290113333707417</data>
+</edge>
+<edge source="860582894" target="993210035" id="0">
+  <data key="d8">936120210</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">30</data>
+  <data key="d12">Avenida Bernardo O'Higgins</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">147.47813926696048</data>
+  <data key="d16">LINESTRING (317989.9395564403 6171125.708738064, 317987.0037671044 6171114.943799632, 317953.26753557875 6170991.053084052, 317952.35172812396 6170987.695308218, 317951.28346753656 6170983.690991368)</data>
+</edge>
+<edge source="993210035" target="993210030" id="0">
+  <data key="d8">299044815</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">España</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">121.88194590389291</data>
+  <data key="d16">LINESTRING (317951.28346753656 6170983.690991368, 317943.40213405446 6170985.965857164, 317940.5042082275 6170986.807580446, 317895.439847095 6170999.834652826, 317870.1618990515 6171007.148424285, 317834.0364298631 6171017.7769748485)</data>
+</edge>
+<edge source="993210035" target="860583112" id="0">
+  <data key="d8">936120210</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">30</data>
+  <data key="d12">Avenida Bernardo O'Higgins</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">121.92838133409747</data>
+  <data key="d16">LINESTRING (317951.28346753656 6170983.690991368, 317949.2356301864 6170976.305452296, 317942.9005888526 6170953.157558822, 317930.1445616727 6170906.5715752, 317923.33786926453 6170881.750047234, 317921.9166921105 6170876.562652212, 317919.11736921384 6170866.332949994)</data>
+</edge>
+<edge source="860583028" target="993210429" id="0">
+  <data key="d8">465885550</data>
+  <data key="d9">secondary</data>
+  <data key="d10">2</data>
+  <data key="d12">Avenida Manuel Rodríguez</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">139.14145184315728</data>
+  <data key="d16">LINESTRING (317796.89894719166 6170896.181917051, 317794.2893172356 6170896.829550634, 317786.4973341045 6170898.762078316, 317672.4189799867 6170928.059628286, 317661.91834894917 6170931.003856538)</data>
+</edge>
+<edge source="860583028" target="993210030" id="0">
+  <data key="d8">1023614575</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Chillán</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">127.62640461164085</data>
+  <data key="d16">LINESTRING (317796.89894719166 6170896.181917051, 317799.0278860438 6170903.1696561305, 317816.6295437927 6170957.61815341, 317820.686121571 6170970.169422764, 317829.682097073 6170997.974457031, 317833.68695267005 6171010.358266203, 317834.0364298631 6171017.7769748485)</data>
+</edge>
+<edge source="993210429" target="5363795924" id="0">
+  <data key="d8">1023454168</data>
+  <data key="d9">secondary</data>
+  <data key="d10">2</data>
+  <data key="d12">Avenida Manuel Rodríguez</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">73.40513853965992</data>
+</edge>
+<edge source="993210429" target="1200754702" id="0">
+  <data key="d8">1023454172</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Chacabuco</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">7.604343634593251</data>
+</edge>
+<edge source="993210030" target="993210026" id="0">
+  <data key="d8">299044815</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">España</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">139.96425135509844</data>
+  <data key="d16">LINESTRING (317834.0364298631 6171017.7769748485, 317818.572402927 6171022.066093691, 317779.61720718734 6171033.326652208, 317702.6106881643 6171055.5988078145, 317699.28835991165 6171056.554148653)</data>
+</edge>
+<edge source="993210030" target="993210083" id="0">
+  <data key="d8">1023614575</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Chillán</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">139.4189054188014</data>
+  <data key="d16">LINESTRING (317834.0364298631 6171017.7769748485, 317834.3948577651 6171024.274928762, 317843.8166015917 6171051.899698431, 317848.9484722974 6171066.7023211485, 317857.43837015156 6171091.790037669, 317859.7467166499 6171098.526088748, 317861.7508250718 6171104.401793564, 317868.71040528966 6171124.721574759, 317877.4494004344 6171149.747593435)</data>
+</edge>
+<edge source="860583112" target="1200753704" id="0">
+  <data key="d8">566843658</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">30</data>
+  <data key="d12">Avenida Bernardo O'Higgins</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">8.872666248138604</data>
+</edge>
+<edge source="860583112" target="860583028" id="0">
+  <data key="d8">[867826070, 566843654, 1023454167]</data>
+  <data key="d9">secondary</data>
+  <data key="d10">2</data>
+  <data key="d12">Avenida Manuel Rodríguez</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">125.57210758317211</data>
+  <data key="d16">LINESTRING (317919.11736921384 6170866.332949994, 317908.84315726865 6170868.971229294, 317907.238602625 6170869.372379452, 317868.1242853347 6170878.965802763, 317807.09722605743 6170893.675409725, 317803.87936135434 6170894.455312068, 317798.97372174344 6170895.667993304, 317796.89894719166 6170896.181917051)</data>
+</edge>
+<edge source="1200753704" target="1200753492" id="0">
+  <data key="d8">566843659</data>
+  <data key="d9">secondary</data>
+  <data key="d10">2</data>
+  <data key="d12">Avenida Manuel Rodríguez</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">9.028970289844603</data>
+</edge>
+<edge source="993210017" target="1200656194" id="0">
+  <data key="d8">85621219</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Guadalupe</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">58.439396479648735</data>
+</edge>
+<edge source="1200656194" target="1200753438" id="0">
+  <data key="d8">85621219</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Guadalupe</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">112.26627108099409</data>
+  <data key="d16">LINESTRING (317169.88832674286 6171164.899059491, 317142.0938149116 6171068.239789257, 317140.7804428714 6171063.6535438355, 317138.9255639921 6171057.214727479)</data>
+</edge>
+<edge source="1200656194" target="1538586296" id="0">
+  <data key="d8">562932084</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d13">False</data>
+  <data key="d14">False</data>
+  <data key="d15">51.08197066019041</data>
+  <data key="d16">LINESTRING (317169.88832674286 6171164.899059491, 317164.12102877896 6171166.516027059, 317123.150787055 6171177.967105299, 317120.6039164462 6171178.682370516)</data>
+</edge>
+<edge source="993210018" target="993210017" id="0">
+  <data key="d8">85621207</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">España</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">139.44886472329435</data>
+  <data key="d16">LINESTRING (317316.8414630443 6171175.60142936, 317221.7261982081 6171209.062738881, 317191.7151235265 6171218.999661067, 317184.8428406146 6171221.271646423)</data>
+</edge>
+<edge source="993210018" target="993210072" id="0">
+  <data key="d8">85621218</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Olegario Lazo</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">136.8242876196707</data>
+  <data key="d16">LINESTRING (317316.8414630443 6171175.60142936, 317318.51782793837 6171182.258587604, 317337.6904269961 6171258.3644144675, 317349.8279081156 6171302.697823815, 317351.3071773456 6171307.720031358)</data>
+</edge>
+<edge source="993210072" target="5330419027" id="0">
+  <data key="d8">89238504</data>
+  <data key="d9">tertiary</data>
+  <data key="d10">2</data>
+  <data key="d12">Cardenal Caro</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">49.66477273688902</data>
+</edge>
+<edge source="993210072" target="993210096" id="0">
+  <data key="d8">85621218</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Olegario Lazo</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">123.63195963470251</data>
+  <data key="d16">LINESTRING (317351.3071773456 6171307.720031358, 317352.4499299864 6171311.65932552, 317367.2525263622 6171362.780314858, 317383.1068140024 6171417.350552194, 317383.9836109523 6171420.3525637025, 317385.33424118324 6171426.315348359)</data>
+</edge>
+<edge source="993210020" target="993210018" id="0">
+  <data key="d8">85621207</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">España</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">138.7696676284385</data>
+  <data key="d16">LINESTRING (317449.4660174444 6171133.9472604925, 317443.92571445694 6171135.690927321, 317316.8414630443 6171175.60142936)</data>
+</edge>
+<edge source="993210020" target="1200752871" id="0">
+  <data key="d8">293089500</data>
+  <data key="d9">tertiary</data>
+  <data key="d10">1</data>
+  <data key="d12">Carampangue</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">148.8289280421854</data>
+  <data key="d16">LINESTRING (317449.4660174444 6171133.9472604925, 317421.22503434634 6171041.174736631, 317414.39418664365 6171017.173359586, 317408.5205182932 6170995.820515088, 317407.3391504291 6170991.514308678)</data>
+</edge>
+<edge source="1200752871" target="1200754134" id="0">
+  <data key="d8">293089500</data>
+  <data key="d9">tertiary</data>
+  <data key="d10">1</data>
+  <data key="d12">Carampangue</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">7.43453586955407</data>
+</edge>
+<edge source="1200752871" target="1200753414" id="0">
+  <data key="d8">[1023454170, 853808747, 853808750]</data>
+  <data key="d9">secondary</data>
+  <data key="d10">2</data>
+  <data key="d12">Avenida Manuel Rodríguez</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">136.56234925298958</data>
+  <data key="d16">LINESTRING (317407.3391504291 6170991.514308678, 317330.09377263323 6171010.505492648, 317326.7469604347 6171011.304879818, 317274.34450767876 6171023.651540289)</data>
+</edge>
+<edge source="993210024" target="8609047548" id="0">
+  <data key="d8">1240043094</data>
+  <data key="d9">living_street</data>
+  <data key="d10">1</data>
+  <data key="d12">Valdivia</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">137.80533808442246</data>
+  <data key="d16">LINESTRING (317567.9896585581 6171092.523680329, 317569.42225132603 6171098.055325607, 317569.8162168021 6171099.483325254, 317603.15332847193 6171219.650822766, 317603.8691603707 6171225.234905314)</data>
+</edge>
+<edge source="993210024" target="993210020" id="0">
+  <data key="d8">1266809770</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">España</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">125.41822428519767</data>
+  <data key="d16">LINESTRING (317567.9896585581 6171092.523680329, 317469.78219724493 6171125.138685216, 317449.4660174444 6171133.9472604925)</data>
+</edge>
+<edge source="8609047548" target="993210080" id="0">
+  <data key="d8">89238504</data>
+  <data key="d9">tertiary</data>
+  <data key="d10">2</data>
+  <data key="d12">Cardenal Caro</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">139.0122284285976</data>
+  <data key="d16">LINESTRING (317603.8691603707 6171225.234905314, 317611.3878236095 6171221.821416156, 317641.08494176436 6171213.352685474, 317660.29263350833 6171208.172290312, 317665.90172490745 6171206.662856339, 317732.69457457494 6171188.6612754855, 317737.673325758 6171187.006237619)</data>
+</edge>
+<edge source="8609047548" target="993210099" id="0">
+  <data key="d8">299044552</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Valdivia</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">123.68370284278735</data>
+  <data key="d16">LINESTRING (317603.8691603707 6171225.234905314, 317604.8216769474 6171234.640526965, 317612.71989735344 6171259.461632257, 317620.9391937944 6171286.153109372, 317635.4630416565 6171332.397139948, 317639.00896655355 6171343.385045094)</data>
+</edge>
+<edge source="993210026" target="993210429" id="0">
+  <data key="d8">1023454173</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Chacabuco</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">131.24694038645896</data>
+  <data key="d16">LINESTRING (317699.28835991165 6171056.554148653, 317697.1627278124 6171049.400017675, 317663.47632914514 6170936.227281764, 317662.96857683687 6170934.519654842, 317661.91834894917 6170931.003856538)</data>
+</edge>
+<edge source="993210026" target="993210024" id="0">
+  <data key="d8">1266809769</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">España</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">135.89365540326614</data>
+  <data key="d16">LINESTRING (317699.28835991165 6171056.554148653, 317693.518399852 6171058.315625943, 317654.5419156064 6171068.776376752, 317590.6387656722 6171085.924479993, 317573.7408849689 6171090.784100339, 317567.9896585581 6171092.523680329)</data>
+</edge>
+<edge source="993210083" target="993210110" id="0">
+  <data key="d8">1023614575</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Chillán</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">120.18079493400796</data>
+</edge>
+<edge source="993210083" target="860582894" id="0">
+  <data key="d8">[1305328186, 72196749]</data>
+  <data key="d9">tertiary</data>
+  <data key="d10">2</data>
+  <data key="d12">Cardenal Caro</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">114.80644097766098</data>
+  <data key="d16">LINESTRING (317877.4494004344 6171149.747593435, 317938.1846902934 6171136.88464851, 317975.1363077667 6171129.056904063, 317979.44886491203 6171128.143133275, 317982.5543160054 6171127.483006053, 317989.9395564403 6171125.708738064)</data>
+</edge>
+<edge source="993210037" target="993210035" id="0">
+  <data key="d8">299044815</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">España</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">9.130795347058507</data>
+</edge>
+<edge source="993210037" target="858153302" id="0">
+  <data key="d8">565607940</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">30</data>
+  <data key="d12">Avenida Bernardo O'Higgins</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">147.8864094136202</data>
+  <data key="d16">LINESTRING (317960.06940092467 6170981.145431009, 317961.1335191747 6170985.360480481, 317989.15254620597 6171092.007202204, 317993.75639553054 6171108.474769056, 317995.02498044353 6171113.026699608, 317998.0162518675 6171123.770535133)</data>
+</edge>
+<edge source="993210066" target="993210094" id="0">
+  <data key="d8">560817944</data>
+  <data key="d9">secondary</data>
+  <data key="d10">2</data>
+  <data key="d12">Negrete</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">124.02866693138186</data>
+</edge>
+<edge source="993210066" target="1200755426" id="0">
+  <data key="d8">89238504</data>
+  <data key="d9">tertiary</data>
+  <data key="d10">2</data>
+  <data key="d12">Cardenal Caro</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">38.945826992925724</data>
+  <data key="d16">LINESTRING (317089.80580166064 6171393.727796958, 317095.8764411421 6171391.628655446, 317126.6731951146 6171380.975221466)</data>
+</edge>
+<edge source="993210094" target="993210130" id="0">
+  <data key="d8">560817942</data>
+  <data key="d9">secondary</data>
+  <data key="d10">1</data>
+  <data key="d12">Negrete</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">135.99036498935502</data>
+</edge>
+<edge source="1200755426" target="993210068" id="0">
+  <data key="d8">89238504</data>
+  <data key="d9">tertiary</data>
+  <data key="d10">2</data>
+  <data key="d12">Cardenal Caro</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">96.59103860180737</data>
+</edge>
+<edge source="1200755426" target="1200752760" id="0">
+  <data key="d8">104047524</data>
+  <data key="d9">living_street</data>
+  <data key="d12">Cardenal Caro</data>
+  <data key="d13">False</data>
+  <data key="d14">True</data>
+  <data key="d15">43.46506076861222</data>
+</edge>
+<edge source="993210068" target="993210017" id="0">
+  <data key="d8">85621219</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Guadalupe</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">134.79936435858323</data>
+  <data key="d16">LINESTRING (317218.81321740244 6171351.43932276, 317209.3200085858 6171315.890171429, 317189.8335287068 6171240.388086116, 317186.4132389268 6171227.249908676, 317184.8428406146 6171221.271646423)</data>
+</edge>
+<edge source="993210068" target="993210072" id="0">
+  <data key="d8">89238504</data>
+  <data key="d9">tertiary</data>
+  <data key="d10">2</data>
+  <data key="d12">Cardenal Caro</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">139.28348131101396</data>
+  <data key="d16">LINESTRING (317218.81321740244 6171351.43932276, 317273.8711056727 6171333.442163501, 317276.93761208095 6171332.437533448, 317344.4621772602 6171310.003770394, 317351.3071773456 6171307.720031358)</data>
+</edge>
+<edge source="5330419027" target="5363796246" id="0">
+  <data key="d8">89238504</data>
+  <data key="d9">tertiary</data>
+  <data key="d10">2</data>
+  <data key="d12">Cardenal Caro</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">93.74246271197786</data>
+  <data key="d16">LINESTRING (317398.51005762885 6171292.008156095, 317482.3390825493 6171264.081040282, 317487.638545883 6171262.454648084)</data>
+</edge>
+<edge source="5330419027" target="8604416208" id="0">
+  <data key="d8">552028562</data>
+  <data key="d9">living_street</data>
+  <data key="d13">False</data>
+  <data key="d14">False</data>
+  <data key="d15">26.468597713988295</data>
+  <data key="d16">LINESTRING (317398.51005762885 6171292.008156095, 317399.3329183109 6171294.487610737, 317406.8987694848 6171317.061054786)</data>
+</edge>
+<edge source="993210096" target="993210141" id="0">
+  <data key="d8">85621218</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Olegario Lazo</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">138.45444204674567</data>
+  <data key="d16">LINESTRING (317385.33424118324 6171426.315348359, 317386.41958000395 6171430.375554269, 317424.4558619431 6171558.847144511)</data>
+</edge>
+<edge source="993210096" target="993210095" id="0">
+  <data key="d8">293089499</data>
+  <data key="d9">tertiary</data>
+  <data key="d10">2</data>
+  <data key="d12">Argomedo</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">140.34685254560574</data>
+  <data key="d16">LINESTRING (317385.33424118324 6171426.315348359, 317350.4885496553 6171437.544363701, 317332.5347051559 6171443.325872848, 317255.7776556427 6171468.062720108, 317251.520084594 6171469.432172588)</data>
+</edge>
+<edge source="993210080" target="993210026" id="0">
+  <data key="d8">85621224</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Chacabuco</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">136.2596906727907</data>
+  <data key="d16">LINESTRING (317737.673325758 6171187.006237619, 317736.13403748453 6171180.828982418, 317714.694666358 6171107.841743084, 317702.46623205754 6171066.192222597, 317701.4598682574 6171062.7771555185, 317699.28835991165 6171056.554148653)</data>
+</edge>
+<edge source="993210080" target="993210083" id="0">
+  <data key="d8">89238504</data>
+  <data key="d9">tertiary</data>
+  <data key="d10">2</data>
+  <data key="d12">Cardenal Caro</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">144.38831234771678</data>
+  <data key="d16">LINESTRING (317737.673325758 6171187.006237619, 317768.77060121304 6171178.720025723, 317877.4494004344 6171149.747593435)</data>
+</edge>
+<edge source="993210110" target="1797749465" id="0">
+  <data key="d8">489664944</data>
+  <data key="d9">tertiary</data>
+  <data key="d10">2</data>
+  <data key="d12">Argomedo</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">65.70364961302387</data>
+</edge>
+<edge source="993210110" target="5408687241" id="0">
+  <data key="d8">1023614575</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Chillán</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">125.28000010535698</data>
+</edge>
+<edge source="993210130" target="993210164" id="0">
+  <data key="d8">560817942</data>
+  <data key="d9">secondary</data>
+  <data key="d10">1</data>
+  <data key="d12">Negrete</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">140.84208164588915</data>
+</edge>
+<edge source="993210130" target="993210137" id="0">
+  <data key="d8">85621210</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Membrillar</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">139.9143976717592</data>
+  <data key="d16">LINESTRING (317162.1141648471 6171642.954480473, 317202.30516153923 6171630.167350439, 317295.5243424386 6171599.997238804)</data>
+</edge>
+<edge source="993210095" target="993210068" id="0">
+  <data key="d8">85621219</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Guadalupe</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">122.68433012186433</data>
+  <data key="d16">LINESTRING (317251.520084594 6171469.432172588, 317220.3210145007 6171356.872654978, 317218.81321740244 6171351.43932276)</data>
+</edge>
+<edge source="993210095" target="993210094" id="0">
+  <data key="d8">293089499</data>
+  <data key="d9">tertiary</data>
+  <data key="d10">2</data>
+  <data key="d12">Argomedo</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">135.2301037521506</data>
+  <data key="d16">LINESTRING (317251.520084594 6171469.432172588, 317144.6604328363 6171505.87868646, 317128.62901043193 6171511.420407936, 317123.24022929353 6171512.91169481)</data>
+</edge>
+<edge source="993210141" target="993210142" id="0">
+  <data key="d8">85621210</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Membrillar</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">140.4784772401086</data>
+  <data key="d16">LINESTRING (317424.4558619431 6171558.847144511, 317470.11561441666 6171544.657778781, 317542.4785304378 6171522.162598457, 317553.80787555163 6171518.646736728, 317558.8401278642 6171517.081602175)</data>
+</edge>
+<edge source="993210141" target="993210167" id="0">
+  <data key="d8">85621218</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Olegario Lazo</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">140.11594512313485</data>
+  <data key="d16">LINESTRING (317424.4558619431 6171558.847144511, 317460.31554017344 6171686.066143891, 317462.40011003276 6171693.441425614)</data>
+</edge>
+<edge source="993210098" target="993210096" id="0">
+  <data key="d8">293089499</data>
+  <data key="d9">tertiary</data>
+  <data key="d10">2</data>
+  <data key="d12">Argomedo</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">143.86001313851904</data>
+  <data key="d16">LINESTRING (317521.9938576002 6171380.767364213, 317518.51193766773 6171382.363044264, 317514.0947769474 6171384.384104529, 317385.33424118324 6171426.315348359)</data>
+</edge>
+<edge source="993210098" target="5363796246" id="0">
+  <data key="d8">293089500</data>
+  <data key="d9">tertiary</data>
+  <data key="d10">1</data>
+  <data key="d12">Carampangue</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">123.50032682977843</data>
+  <data key="d16">LINESTRING (317521.9938576002 6171380.767364213, 317520.3994822674 6171371.803994412, 317490.1960767996 6171270.038981065, 317487.638545883 6171262.454648084)</data>
+</edge>
+<edge source="5363796246" target="8609047548" id="0">
+  <data key="d8">89238504</data>
+  <data key="d9">tertiary</data>
+  <data key="d10">2</data>
+  <data key="d12">Cardenal Caro</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">121.8902952435443</data>
+  <data key="d16">LINESTRING (317487.638545883 6171262.454648084, 317500.43201514095 6171259.134177126, 317550.55073763744 6171243.046331852, 317596.30965430173 6171228.392385653, 317598.78638846107 6171227.50917533, 317603.8691603707 6171225.234905314)</data>
+</edge>
+<edge source="5363796246" target="993210020" id="0">
+  <data key="d8">293089500</data>
+  <data key="d9">tertiary</data>
+  <data key="d10">1</data>
+  <data key="d12">Carampangue</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">134.31613253506134</data>
+  <data key="d16">LINESTRING (317487.638545883 6171262.454648084, 317484.87620689784 6171253.157556476, 317464.8090914461 6171185.589151558, 317463.15660952736 6171180.042054987, 317462.13284570497 6171176.582232393, 317451.6775273213 6171141.391636899, 317449.4660174444 6171133.9472604925)</data>
+</edge>
+<edge source="993210099" target="993210144" id="0">
+  <data key="d8">299044552</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Valdivia</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">145.73429121219598</data>
+  <data key="d16">LINESTRING (317639.00896655355 6171343.385045094, 317640.5078370074 6171348.352104623, 317658.24545549985 6171406.154406403, 317660.0994720807 6171412.1936318185, 317679.35680277337 6171476.2504199315, 317681.26042791136 6171482.568004886)</data>
+</edge>
+<edge source="993210099" target="993210098" id="0">
+  <data key="d8">489664944</data>
+  <data key="d9">tertiary</data>
+  <data key="d10">2</data>
+  <data key="d12">Argomedo</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">122.7071985725407</data>
+  <data key="d16">LINESTRING (317639.00896655355 6171343.385045094, 317633.67257885577 6171345.02189276, 317531.17063881544 6171376.576648716, 317521.9938576002 6171380.767364213)</data>
+</edge>
+<edge source="993210144" target="993210146" id="0">
+  <data key="d8">85621210</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Membrillar</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">136.10418365621214</data>
+</edge>
+<edge source="993210144" target="993210169" id="0">
+  <data key="d8">299044552</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Valdivia</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">139.32188926097336</data>
+  <data key="d16">LINESTRING (317681.26042791136 6171482.568004886, 317688.54649349034 6171503.548985048, 317722.8336444891 6171602.209138875, 317723.719746066 6171604.745279731, 317726.35271559225 6171614.106299378)</data>
+</edge>
+<edge source="993210106" target="993210080" id="0">
+  <data key="d8">85621224</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Chacabuco</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">122.43681142000443</data>
+  <data key="d16">LINESTRING (317772.4029241097 6171304.160200693, 317771.21871823375 6171299.987146266, 317762.14785491093 6171268.053055644, 317738.7308240196 6171191.088038904, 317737.673325758 6171187.006237619)</data>
+</edge>
+<edge source="993210106" target="993210099" id="0">
+  <data key="d8">489664944</data>
+  <data key="d9">tertiary</data>
+  <data key="d10">2</data>
+  <data key="d12">Argomedo</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">138.79243444901454</data>
+  <data key="d16">LINESTRING (317772.4029241097 6171304.160200693, 317644.7594546061 6171341.689780736, 317639.00896655355 6171343.385045094)</data>
+</edge>
+<edge source="1797749465" target="1797749474" id="0">
+  <data key="d8">168522753</data>
+  <data key="d9">living_street</data>
+  <data key="d13">False</data>
+  <data key="d14">True</data>
+  <data key="d15">52.509647663796244</data>
+</edge>
+<edge source="1797749465" target="993210106" id="0">
+  <data key="d8">489664944</data>
+  <data key="d9">tertiary</data>
+  <data key="d10">2</data>
+  <data key="d12">Argomedo</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">83.67362943452913</data>
+</edge>
+<edge source="5408687241" target="5458177853" id="0">
+  <data key="d8">559621068</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Chillán</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">21.768332426772066</data>
+  <data key="d16">LINESTRING (317954.351663208 6171382.358636357, 317955.6324651857 6171384.89142186, 317957.27667376096 6171386.210846491, 317959.484591246 6171387.330543871, 317961.60535899014 6171388.215520205, 317964.17165430577 6171387.910941537, 317966.48021753936 6171387.1796623785, 317969.2336629913 6171385.758114377, 317972.4453078817 6171383.435743945)</data>
+</edge>
+<edge source="5408687241" target="5397477276" id="0">
+  <data key="d8">1023614575</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Chillán</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">23.14917100763679</data>
+  <data key="d16">LINESTRING (317954.351663208 6171382.358636357, 317956.7515138205 6171391.448705075, 317957.8619950798 6171395.642470265, 317958.5419721474 6171398.8624555115, 317958.9325428737 6171401.399920314, 317959.2309661514 6171404.889788616)</data>
+</edge>
+<edge source="993210115" target="993210110" id="0">
+  <data key="d8">489664944</data>
+  <data key="d9">tertiary</data>
+  <data key="d10">2</data>
+  <data key="d12">Argomedo</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">106.71501433075062</data>
+  <data key="d16">LINESTRING (318019.0545810114 6171233.59736393, 318011.83744333667 6171235.6856405195, 318009.03205141885 6171236.4848268535, 317916.3363243524 6171263.232446369)</data>
+</edge>
+<edge source="993210115" target="860582894" id="0">
+  <data key="d8">[936120211, 934498779]</data>
+  <data key="d9">primary</data>
+  <data key="d10">['3', '2']</data>
+  <data key="d11">30</data>
+  <data key="d12">Avenida Bernardo O'Higgins</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">111.97149763934208</data>
+  <data key="d16">LINESTRING (318019.0545810114 6171233.59736393, 318004.15492014354 6171178.381449826, 317992.09515452 6171133.684445383, 317989.9395564403 6171125.708738064)</data>
+</edge>
+<edge source="993210137" target="993210095" id="0">
+  <data key="d8">85621219</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Guadalupe</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">138.0334070438689</data>
+</edge>
+<edge source="993210137" target="993210141" id="0">
+  <data key="d8">85621210</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Membrillar</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">135.10544506920232</data>
+  <data key="d16">LINESTRING (317295.5243424386 6171599.997238804, 317328.065517774 6171589.788083101, 317385.9442777715 6171571.20232359, 317415.4051406621 6171561.753167569, 317418.4343525232 6171560.781038377, 317424.4558619431 6171558.847144511)</data>
+</edge>
+<edge source="993210142" target="993210144" id="0">
+  <data key="d8">85621210</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Membrillar</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">126.96090774762253</data>
+  <data key="d16">LINESTRING (317558.8401278642 6171517.081602175, 317563.73106192244 6171515.702303888, 317650.31865507993 6171491.289776818, 317677.0155945034 6171483.760371339, 317681.26042791136 6171482.568004886)</data>
+</edge>
+<edge source="993210142" target="993210098" id="0">
+  <data key="d8">85621223</data>
+  <data key="d9">tertiary</data>
+  <data key="d10">1</data>
+  <data key="d12">Carampangue</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">141.50483973988102</data>
+  <data key="d16">LINESTRING (317558.8401278642 6171517.081602175, 317524.312883517 6171391.143063055, 317523.4310273638 6171387.930151742, 317521.9938576002 6171380.767364213)</data>
+</edge>
+<edge source="993210167" target="11064595484" id="0">
+  <data key="d8">85621211</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">El Roble</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">68.74468339391976</data>
+</edge>
+<edge source="993210146" target="5397477268" id="0">
+  <data key="d8">85621210</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Membrillar</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">149.24816496784652</data>
+  <data key="d16">LINESTRING (317812.0802000225 6171444.13503708, 317900.8938450761 6171416.113636557, 317926.2555957389 6171406.926222252, 317932.1143914573 6171405.321675735, 317937.1747087892 6171405.12164644, 317941.60865886346 6171406.440476667, 317945.5254301436 6171408.392672149, 317947.4791206914 6171409.374224639, 317953.2065538042 6171413.514568629)</data>
+</edge>
+<edge source="993210146" target="993210106" id="0">
+  <data key="d8">85621224</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Chacabuco</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">145.77581445901467</data>
+  <data key="d16">LINESTRING (317812.0802000225 6171444.13503708, 317797.6640146761 6171393.299918831, 317772.4029241097 6171304.160200693)</data>
+</edge>
+<edge source="993210169" target="1538600402" id="0">
+  <data key="d8">299044552</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Valdivia</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">79.38496071777747</data>
+</edge>
+<edge source="993210169" target="1538600462" id="0">
+  <data key="d8">85621211</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">El Roble</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">40.37861957986737</data>
+  <data key="d16">LINESTRING (317726.35271559225 6171614.106299378, 317721.04699115 6171615.5773758385, 317687.3759538939 6171624.933467161)</data>
+</edge>
+<edge source="5397477268" target="5397477276" id="0">
+  <data key="d8">853926054</data>
+  <data key="d9">secondary</data>
+  <data key="d10">2</data>
+  <data key="d11">30</data>
+  <data key="d12">Avenida Manso de Velasco</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">10.530420911961286</data>
+</edge>
+<edge source="5397477268" target="5397477280" id="0">
+  <data key="d8">566864833</data>
+  <data key="d9">tertiary</data>
+  <data key="d10">2</data>
+  <data key="d12">Membrillar</data>
+  <data key="d13">False</data>
+  <data key="d14">False</data>
+  <data key="d15">7.522684834454494</data>
+  <data key="d16">LINESTRING (317953.2065538042 6171413.514568629, 317956.83460805716 6171416.149002947, 317959.3048571534 6171417.928496612)</data>
+</edge>
+<edge source="993210166" target="1538609659" id="0">
+  <data key="d8">85621219</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Guadalupe</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">52.04707711069409</data>
+</edge>
+<edge source="993210166" target="993210164" id="0">
+  <data key="d8">85621211</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">El Roble</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">137.2317131330741</data>
+  <data key="d16">LINESTRING (317331.0186873603 6171735.420343128, 317208.79635642737 6171775.459096555, 317200.38161180704 6171778.211051669)</data>
+</edge>
+<edge source="1538609659" target="1538609628" id="0">
+  <data key="d8">140433329</data>
+  <data key="d9">living_street</data>
+  <data key="d10">1</data>
+  <data key="d12">Pasaje Sargento Rebolledo</data>
+  <data key="d13">False</data>
+  <data key="d14">True</data>
+  <data key="d15">65.22608487222828</data>
+</edge>
+<edge source="1538609659" target="993210137" id="0">
+  <data key="d8">85621219</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Guadalupe</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">88.23224735578343</data>
+  <data key="d16">LINESTRING (317317.85011522786 6171685.174866378, 317297.58077815943 6171607.860217988, 317295.5243424386 6171599.997238804)</data>
+</edge>
+<edge source="11064595484" target="1538609581" id="0">
+  <data key="d8">140433331</data>
+  <data key="d9">living_street</data>
+  <data key="d12">Pasaje Ursucinio Peña</data>
+  <data key="d13">False</data>
+  <data key="d14">True</data>
+  <data key="d15">31.088813890404687</data>
+</edge>
+<edge source="11064595484" target="993210166" id="0">
+  <data key="d8">85621211</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">El Roble</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">68.94184833138657</data>
+  <data key="d16">LINESTRING (317396.8193138036 6171714.449920176, 317339.9029494981 6171732.588775255, 317331.0186873603 6171735.420343128)</data>
+</edge>
+<edge source="993210168" target="993210167" id="0">
+  <data key="d8">85621211</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">El Roble</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">137.65646728398505</data>
+</edge>
+<edge source="993210168" target="993210142" id="0">
+  <data key="d8">85621223</data>
+  <data key="d9">tertiary</data>
+  <data key="d10">1</data>
+  <data key="d12">Carampangue</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">138.62656325807373</data>
+  <data key="d16">LINESTRING (317593.596781819 6171650.991061896, 317586.0184643315 6171621.560525494, 317567.32852399827 6171550.147268469, 317565.0074015384 6171541.2694480065, 317560.9694806392 6171525.445249151, 317558.8401278642 6171517.081602175)</data>
+</edge>
+<edge source="1538600402" target="1538600484" id="0">
+  <data key="d8">140432844</data>
+  <data key="d9">living_street</data>
+  <data key="d12">Pasaje Norte</data>
+  <data key="d13">False</data>
+  <data key="d14">False</data>
+  <data key="d15">43.38076698762141</data>
+</edge>
+<edge source="1538600402" target="5397477293" id="0">
+  <data key="d8">559621070</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Valdivia</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">21.614055335879133</data>
+  <data key="d16">LINESTRING (317748.95608777483 6171690.045519672, 317753.76782714814 6171703.876551446, 317756.04330708773 6171710.4233455835)</data>
+</edge>
+<edge source="1538600462" target="1538600459" id="0">
+  <data key="d8">85621211</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">El Roble</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">40.84988280199653</data>
+</edge>
+<edge source="1538600462" target="1538600484" id="0">
+  <data key="d8">566864831</data>
+  <data key="d9">living_street</data>
+  <data key="d10">1</data>
+  <data key="d12">Pasaje Central</data>
+  <data key="d13">False</data>
+  <data key="d14">True</data>
+  <data key="d15">78.40289147187556</data>
+</edge>
+<edge source="993210373" target="993210439" id="0">
+  <data key="d8">85621222</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Quechereguas</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">136.1195155441712</data>
+</edge>
+<edge source="993210373" target="993210374" id="0">
+  <data key="d8">853808519</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Olegario Lazo</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">141.43363124925796</data>
+  <data key="d16">LINESTRING (317231.94508513855 6170881.245475149, 317252.41762173444 6170949.532686492, 317257.95341858413 6170967.994128096, 317271.12592920597 6171011.915419839, 317272.3845372483 6171016.489466665)</data>
+</edge>
+<edge source="993210439" target="993210440" id="0">
+  <data key="d8">85621222</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Quechereguas</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">124.28655644049684</data>
+  <data key="d16">LINESTRING (317363.5414323242 6170845.475294462, 317376.22583216225 6170842.541217967, 317402.21267399867 6170836.507681409, 317457.9459630149 6170823.638015177, 317485.01503903116 6170818.0916175535)</data>
+</edge>
+<edge source="993210374" target="1200753414" id="0">
+  <data key="d8">853808518</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Olegario Lazo</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">7.440166266297289</data>
+</edge>
+<edge source="993210374" target="1200754134" id="0">
+  <data key="d8">853808521</data>
+  <data key="d9">secondary</data>
+  <data key="d10">1</data>
+  <data key="d12">Avenida Manuel Rodríguez</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">136.50392589956974</data>
+  <data key="d16">LINESTRING (317272.3845372483 6171016.489466665, 317324.7524518656 6171004.0311817285, 317328.099480657 6171003.220704107, 317392.59533940046 6170987.661683228, 317400.5550160704 6170985.61073505, 317405.3236132794 6170984.373363365)</data>
+</edge>
+<edge source="1200753414" target="993210018" id="0">
+  <data key="d8">85621218</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Olegario Lazo</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">158.09205779898755</data>
+  <data key="d16">LINESTRING (317274.34450767876 6171023.651540289, 317275.35484702594 6171027.321940975, 317316.8414630443 6171175.60142936)</data>
+</edge>
+<edge source="1200753414" target="1200753874" id="0">
+  <data key="d8">[853808520, 853808513, 853808514, 853808507]</data>
+  <data key="d9">secondary</data>
+  <data key="d10">2</data>
+  <data key="d12">Avenida Manuel Rodríguez</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">90.2725687318208</data>
+  <data key="d16">LINESTRING (317274.34450767876 6171023.651540289, 317239.96482459287 6171032.259608981, 317211.6816295525 6171039.301450462, 317202.6259040497 6171041.552502122, 317186.58928816713 6171045.540790199)</data>
+</edge>
+<edge source="1200754134" target="993210439" id="0">
+  <data key="d8">293089497</data>
+  <data key="d9">tertiary</data>
+  <data key="d10">2</data>
+  <data key="d12">Carampangue</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">145.3251654652806</data>
+  <data key="d16">LINESTRING (317405.3236132794 6170984.373363365, 317366.1421324116 6170854.11461306, 317363.5414323242 6170845.475294462)</data>
+</edge>
+<edge source="1200754134" target="1200754244" id="0">
+  <data key="d8">293089498</data>
+  <data key="d9">secondary</data>
+  <data key="d10">2</data>
+  <data key="d12">Avenida Manuel Rodríguez</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">126.67048664832392</data>
+  <data key="d16">LINESTRING (317405.3236132794 6170984.373363365, 317523.1153516405 6170956.250700429, 317528.7671231042 6170954.897536488)</data>
+</edge>
+<edge source="993210387" target="993210374" id="0">
+  <data key="d8">[853808512, 562932098, 853808508, 853808510, 853808511]</data>
+  <data key="d9">secondary</data>
+  <data key="d10">1</data>
+  <data key="d12">Avenida Manuel Rodríguez</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">139.23106983268795</data>
+  <data key="d16">LINESTRING (317136.86525664385 6171049.562430343, 317182.4964555036 6171038.580660177, 317200.67080344993 6171034.146403419, 317209.69812754757 6171031.9391754195, 317223.40956905327 6171028.592849669, 317238.02453794936 6171025.03134186, 317272.3845372483 6171016.489466665)</data>
+</edge>
+<edge source="993210387" target="993210396" id="0">
+  <data key="d8">562932100</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Guadalupe</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">135.88591352687286</data>
+  <data key="d16">LINESTRING (317136.86525664385 6171049.562430343, 317118.233685844 6170981.943770144, 317100.7150456384 6170918.851863416)</data>
+</edge>
+<edge source="993210396" target="993210373" id="0">
+  <data key="d8">85621222</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Quechereguas</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">136.264822386253</data>
+</edge>
+<edge source="993210396" target="1200778886" id="0">
+  <data key="d8">562932100</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Guadalupe</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">85.15099302317472</data>
+  <data key="d16">LINESTRING (317100.7150456384 6170918.851863416, 317100.02814198425 6170916.463826033, 317077.11248254095 6170837.20982258)</data>
+</edge>
+<edge source="993210426" target="1200752871" id="0">
+  <data key="d8">1023454170</data>
+  <data key="d9">secondary</data>
+  <data key="d10">2</data>
+  <data key="d12">Avenida Manuel Rodríguez</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">126.8877489890092</data>
+  <data key="d16">LINESTRING (317530.8419507114 6170961.362788952, 317467.14503227815 6170976.916315792, 317460.653699583 6170978.496984474, 317411.8203288493 6170990.426600225, 317407.3391504291 6170991.514308678)</data>
+</edge>
+<edge source="993210426" target="8645412836" id="0">
+  <data key="d8">1240043094</data>
+  <data key="d9">living_street</data>
+  <data key="d10">1</data>
+  <data key="d12">Valdivia</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">53.422276006685316</data>
+  <data key="d16">LINESTRING (317530.8419507114 6170961.362788952, 317533.0949619812 6170969.029876398, 317545.01535948494 6171012.759575265)</data>
+</edge>
+<edge source="8645412836" target="993210024" id="0">
+  <data key="d8">1240043094</data>
+  <data key="d9">living_street</data>
+  <data key="d10">1</data>
+  <data key="d12">Valdivia</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">83.16997362937435</data>
+  <data key="d16">LINESTRING (317545.01535948494 6171012.759575265, 317565.84731118614 6171084.825501484, 317567.35001513857 6171090.05894912, 317567.9896585581 6171092.523680329)</data>
+</edge>
+<edge source="5363795924" target="8645412836" id="0">
+  <data key="d8">[1271564784, 104047446]</data>
+  <data key="d9">living_street</data>
+  <data key="d10">1</data>
+  <data key="d12">Teniente Hernán Merino Correa</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">109.45834885284347</data>
+  <data key="d16">LINESTRING (317590.18809481437 6170947.254260252, 317592.137157331 6170954.049884487, 317602.37976954854 6170990.268007707, 317602.18730311794 6170993.049201848, 317601.3791756997 6170995.407724379, 317600.73094910814 6170996.171636741, 317599.6413255513 6170997.448340198, 317596.81541934516 6170998.82396511, 317562.4567092365 6171008.254691988, 317560.4177101615 6171008.813652674, 317550.0565066711 6171011.660650354, 317545.01535948494 6171012.759575265)</data>
+</edge>
+<edge source="5363795924" target="993210426" id="0">
+  <data key="d8">1023454170</data>
+  <data key="d9">secondary</data>
+  <data key="d10">2</data>
+  <data key="d12">Avenida Manuel Rodríguez</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">60.88488297779847</data>
+  <data key="d16">LINESTRING (317590.18809481437 6170947.254260252, 317540.8294163274 6170958.85240897, 317537.3631806751 6170959.660610752, 317530.8419507114 6170961.362788952)</data>
+</edge>
+<edge source="1200754702" target="1200755433" id="0">
+  <data key="d8">562664387</data>
+  <data key="d9">secondary</data>
+  <data key="d10">2</data>
+  <data key="d12">Avenida Manuel Rodríguez</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">138.60258333857638</data>
+  <data key="d16">LINESTRING (317660.02603396476 6170923.654589478, 317780.39466693584 6170892.261956228, 317784.12882462493 6170891.359082319, 317791.6803469141 6170889.52168192, 317794.4555201384 6170888.855117826)</data>
+</edge>
+<edge source="993210440" target="1200754244" id="0">
+  <data key="d8">104047457</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Valdivia</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">143.90180449917733</data>
+  <data key="d16">LINESTRING (317485.01503903116 6170818.0916175535, 317515.1051332402 6170912.47602194, 317525.822704321 6170945.996299583, 317528.7671231042 6170954.897536488)</data>
+</edge>
+<edge source="1200754244" target="993210426" id="0">
+  <data key="d8">1240043093</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Valdivia</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">6.802743182248248</data>
+</edge>
+<edge source="1200754244" target="1200754702" id="0">
+  <data key="d8">1023454169</data>
+  <data key="d9">secondary</data>
+  <data key="d10">2</data>
+  <data key="d12">Avenida Manuel Rodríguez</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">134.667558654002</data>
+  <data key="d16">LINESTRING (317528.7671231042 6170954.897536488, 317535.7094210055 6170953.248045249, 317588.4279461375 6170940.650984166, 317651.42591988586 6170925.615464183, 317660.02603396476 6170923.654589478)</data>
+</edge>
+<edge source="1200753438" target="993210387" id="0">
+  <data key="d8">562932099</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Guadalupe</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">7.940622984013943</data>
+</edge>
+<edge source="1200753438" target="4788405185" id="0">
+  <data key="d8">562932101</data>
+  <data key="d9">secondary</data>
+  <data key="d10">2</data>
+  <data key="d12">Avenida Manuel Rodríguez</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">47.42761122257282</data>
+  <data key="d16">LINESTRING (317138.9255639921 6171057.214727479, 317130.4149443765 6171059.276761632, 317092.8503693491 6171068.831060779)</data>
+</edge>
+<edge source="1538586296" target="1538586300" id="0">
+  <data key="d8">140432156</data>
+  <data key="d9">living_street</data>
+  <data key="d12">Eliseo Merino</data>
+  <data key="d13">False</data>
+  <data key="d14">False</data>
+  <data key="d15">12.90899502618445</data>
+  <data key="d16">LINESTRING (317120.6039164462 6171178.682370516, 317121.35700110625 6171181.437866561, 317124.0383377118 6171191.099645282)</data>
+</edge>
+<edge source="1538586296" target="1200656194" id="0">
+  <data key="d8">562932084</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d13">False</data>
+  <data key="d14">True</data>
+  <data key="d15">51.0819706601904</data>
+  <data key="d16">LINESTRING (317120.6039164462 6171178.682370516, 317123.150787055 6171177.967105299, 317164.12102877896 6171166.516027059, 317169.88832674286 6171164.899059491)</data>
+</edge>
+<edge source="1200752760" target="1200755426" id="0">
+  <data key="d8">104047524</data>
+  <data key="d9">living_street</data>
+  <data key="d12">Cardenal Caro</data>
+  <data key="d13">False</data>
+  <data key="d14">False</data>
+  <data key="d15">43.46506076861222</data>
+</edge>
+<edge source="1200753874" target="1200753673" id="0">
+  <data key="d8">104047453</data>
+  <data key="d9">living_street</data>
+  <data key="d10">1</data>
+  <data key="d12">Pasaje Interior Manuel Rodríguez</data>
+  <data key="d13">False</data>
+  <data key="d14">True</data>
+  <data key="d15">77.88423657832564</data>
+</edge>
+<edge source="1200753874" target="1200753438" id="0">
+  <data key="d8">[853808506, 567220510]</data>
+  <data key="d9">secondary</data>
+  <data key="d10">3</data>
+  <data key="d12">Avenida Manuel Rodríguez</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">48.97899559775078</data>
+  <data key="d16">LINESTRING (317186.58928816713 6171045.540790199, 317184.8003309085 6171045.982558327, 317138.9255639921 6171057.214727479)</data>
+</edge>
+<edge source="4788405185" target="4788405184" id="0">
+  <data key="d8">486134704</data>
+  <data key="d9">living_street</data>
+  <data key="d10">2</data>
+  <data key="d12">Pasaje Marambio</data>
+  <data key="d13">False</data>
+  <data key="d14">True</data>
+  <data key="d15">60.87414370584053</data>
+  <data key="d16">LINESTRING (317092.8503693491 6171068.831060779, 317094.5643379515 6171075.4335369505, 317108.13252325944 6171127.629135849)</data>
+</edge>
+<edge source="1200753492" target="1200754409" id="0">
+  <data key="d8">566843657</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">40</data>
+  <data key="d12">Avenida Bernardo O'Higgins</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">8.701092625176194</data>
+</edge>
+<edge source="1200754409" target="860583112" id="0">
+  <data key="d8">566843661</data>
+  <data key="d9">secondary</data>
+  <data key="d10">2</data>
+  <data key="d12">Avenida Manuel Rodríguez</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">9.113349176885432</data>
+</edge>
+<edge source="1200754409" target="993210037" id="0">
+  <data key="d8">[937835459, 937835460, 867826071]</data>
+  <data key="d9">primary</data>
+  <data key="d10">['3', '2']</data>
+  <data key="d11">30</data>
+  <data key="d12">Avenida Bernardo O'Higgins</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">121.64620681226877</data>
+  <data key="d16">LINESTRING (317927.9619571236 6170864.065968737, 317930.63112557144 6170874.38187114, 317933.33480918186 6170884.809406845, 317941.097942743 6170912.789783428, 317957.02646869456 6170970.234125791, 317957.9258938484 6170973.491719076, 317960.06940092467 6170981.145431009)</data>
+</edge>
+<edge source="1200753673" target="1200753874" id="0">
+  <data key="d8">104047453</data>
+  <data key="d9">living_street</data>
+  <data key="d10">1</data>
+  <data key="d12">Pasaje Interior Manuel Rodríguez</data>
+  <data key="d13">False</data>
+  <data key="d14">False</data>
+  <data key="d15">77.88423657832564</data>
+</edge>
+<edge source="1200753805" target="993210066" id="0">
+  <data key="d8">560817944</data>
+  <data key="d9">secondary</data>
+  <data key="d10">2</data>
+  <data key="d12">Negrete</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">76.9654231156028</data>
+  <data key="d16">LINESTRING (317067.62934572017 6171320.180552162, 317080.2376106386 6171361.993892996, 317086.5756341729 6171383.045465954, 317089.80580166064 6171393.727796958)</data>
+</edge>
+<edge source="1200755433" target="1200753704" id="0">
+  <data key="d8">[1023454166, 566843655]</data>
+  <data key="d9">secondary</data>
+  <data key="d10">2</data>
+  <data key="d12">Avenida Manuel Rodríguez</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">126.06638655358873</data>
+  <data key="d16">LINESTRING (317794.4555201384 6170888.855117826, 317796.364311412 6170888.382308551, 317801.5829107147 6170887.120313456, 317865.2614828423 6170871.031610575, 317900.53178124153 6170861.861851316, 317905.0051809022 6170860.696089648, 317906.517789446 6170860.304226064, 317916.87258229696 6170857.767395484)</data>
+</edge>
+<edge source="1200755433" target="860583028" id="0">
+  <data key="d8">1023614576</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Chillán</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">7.737837974179331</data>
+  <data key="d16">LINESTRING (317794.4555201384 6170888.855117826, 317795.6438183805 6170892.35142622, 317796.89894719166 6170896.181917051)</data>
+</edge>
+<edge source="1538586300" target="1538586296" id="0">
+  <data key="d8">140432156</data>
+  <data key="d9">living_street</data>
+  <data key="d12">Eliseo Merino</data>
+  <data key="d13">False</data>
+  <data key="d14">True</data>
+  <data key="d15">12.90899502618445</data>
+  <data key="d16">LINESTRING (317124.0383377118 6171191.099645282, 317121.35700110625 6171181.437866561, 317120.6039164462 6171178.682370516)</data>
+</edge>
+<edge source="1538586300" target="1538586300" id="0">
+  <data key="d8">659640203</data>
+  <data key="d9">living_street</data>
+  <data key="d12">Eliseo Merino</data>
+  <data key="d13">False</data>
+  <data key="d14">False</data>
+  <data key="d15">43.66283717016436</data>
+  <data key="d16">LINESTRING (317124.0383377118 6171191.099645282, 317125.3527080515 6171190.992472155, 317126.8492234324 6171190.955471886, 317128.0362350287 6171191.256318818, 317128.9298972046 6171192.006288292, 317131.8420085745 6171202.993000689, 317131.59818550514 6171204.186507365, 317130.97260222386 6171205.194940538, 317130.05764638225 6171205.986839006, 317128.38680882676 6171206.486410352, 317126.9964220497 6171206.725229062, 317125.7146097162 6171206.577847138, 317124.56604171055 6171206.188994933, 317123.62760919624 6171205.382662378, 317120.45277688175 6171194.224320974, 317120.8398624365 6171193.211175276, 317121.6724800486 6171192.406554967, 317122.68570830184 6171191.749746604, 317124.0383377118 6171191.099645282)</data>
+</edge>
+<edge source="1538586300" target="1538586300" id="1">
+  <data key="d8">659640203</data>
+  <data key="d9">living_street</data>
+  <data key="d12">Eliseo Merino</data>
+  <data key="d13">False</data>
+  <data key="d14">True</data>
+  <data key="d15">43.66283717016437</data>
+  <data key="d16">LINESTRING (317124.0383377118 6171191.099645282, 317122.68570830184 6171191.749746604, 317121.6724800486 6171192.406554967, 317120.8398624365 6171193.211175276, 317120.45277688175 6171194.224320974, 317123.62760919624 6171205.382662378, 317124.56604171055 6171206.188994933, 317125.7146097162 6171206.577847138, 317126.9964220497 6171206.725229062, 317128.38680882676 6171206.486410352, 317130.05764638225 6171205.986839006, 317130.97260222386 6171205.194940538, 317131.59818550514 6171204.186507365, 317131.8420085745 6171202.993000689, 317128.9298972046 6171192.006288292, 317128.0362350287 6171191.256318818, 317126.8492234324 6171190.955471886, 317125.3527080515 6171190.992472155, 317124.0383377118 6171191.099645282)</data>
+</edge>
+<edge source="1538600484" target="1538600402" id="0">
+  <data key="d8">140432844</data>
+  <data key="d9">living_street</data>
+  <data key="d12">Pasaje Norte</data>
+  <data key="d13">False</data>
+  <data key="d14">True</data>
+  <data key="d15">43.38076698762141</data>
+</edge>
+<edge source="1538600484" target="1538600462" id="0">
+  <data key="d8">566864831</data>
+  <data key="d9">living_street</data>
+  <data key="d10">1</data>
+  <data key="d12">Pasaje Central</data>
+  <data key="d13">False</data>
+  <data key="d14">False</data>
+  <data key="d15">78.40289147187556</data>
+</edge>
+<edge source="1538600484" target="8127803820" id="0">
+  <data key="d8">566864831</data>
+  <data key="d9">living_street</data>
+  <data key="d10">1</data>
+  <data key="d12">Pasaje Central</data>
+  <data key="d13">False</data>
+  <data key="d14">True</data>
+  <data key="d15">15.457176166497934</data>
+</edge>
+<edge source="5397477293" target="5397477295" id="0">
+  <data key="d8">562664389</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Valdivia</data>
+  <data key="d13">False</data>
+  <data key="d14">True</data>
+  <data key="d15">13.332906613566395</data>
+</edge>
+<edge source="5397477293" target="5397476701" id="0">
+  <data key="d8">140434180</data>
+  <data key="d9">secondary</data>
+  <data key="d10">2</data>
+  <data key="d11">30</data>
+  <data key="d12">Avenida Manso de Velasco</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">83.0760069497708</data>
+  <data key="d16">LINESTRING (317756.04330708773 6171710.4233455835, 317769.73248053086 6171689.600245074, 317775.0866950897 6171681.47276687, 317801.6960078598 6171641.120636264)</data>
+</edge>
+<edge source="1538600459" target="8127803819" id="0">
+  <data key="d8">872825470</data>
+  <data key="d9">living_street</data>
+  <data key="d10">1</data>
+  <data key="d12">Pasaje Maturana</data>
+  <data key="d13">False</data>
+  <data key="d14">False</data>
+  <data key="d15">93.83520020321275</data>
+</edge>
+<edge source="1538600459" target="993210168" id="0">
+  <data key="d8">85621211</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">El Roble</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">56.30409344012832</data>
+  <data key="d16">LINESTRING (317647.9467533742 6171635.895804663, 317599.01328784146 6171649.488952519, 317593.596781819 6171650.991061896)</data>
+</edge>
+<edge source="8127803819" target="8127803820" id="0">
+  <data key="d8">140432843</data>
+  <data key="d9">living_street</data>
+  <data key="d13">False</data>
+  <data key="d14">True</data>
+  <data key="d15">40.92916076427301</data>
+</edge>
+<edge source="8127803819" target="1538600459" id="0">
+  <data key="d8">872825470</data>
+  <data key="d9">living_street</data>
+  <data key="d10">1</data>
+  <data key="d12">Pasaje Maturana</data>
+  <data key="d13">False</data>
+  <data key="d14">True</data>
+  <data key="d15">93.83520020321275</data>
+</edge>
+<edge source="8127803819" target="8127803821" id="0">
+  <data key="d8">872825470</data>
+  <data key="d9">living_street</data>
+  <data key="d10">1</data>
+  <data key="d12">Pasaje Maturana</data>
+  <data key="d13">False</data>
+  <data key="d14">False</data>
+  <data key="d15">49.91415469339324</data>
+  <data key="d16">LINESTRING (317671.45284089283 6171726.543542143, 317679.2803188748 6171755.457399023, 317660.03439948184 6171760.659335636)</data>
+</edge>
+<edge source="8127803820" target="8127803819" id="0">
+  <data key="d8">140432843</data>
+  <data key="d9">living_street</data>
+  <data key="d13">False</data>
+  <data key="d14">False</data>
+  <data key="d15">40.92916076427301</data>
+</edge>
+<edge source="8127803820" target="1538600484" id="0">
+  <data key="d8">566864831</data>
+  <data key="d9">living_street</data>
+  <data key="d10">1</data>
+  <data key="d12">Pasaje Central</data>
+  <data key="d13">False</data>
+  <data key="d14">False</data>
+  <data key="d15">15.457176166497934</data>
+</edge>
+<edge source="8127803820" target="5397477299" id="0">
+  <data key="d8">566864831</data>
+  <data key="d9">living_street</data>
+  <data key="d10">1</data>
+  <data key="d12">Pasaje Central</data>
+  <data key="d13">False</data>
+  <data key="d14">True</data>
+  <data key="d15">38.26402533559875</data>
+  <data key="d16">LINESTRING (317710.9649459433 6171715.582717205, 317714.7282447157 6171729.060256067, 317730.7956617237 6171739.395957788, 317735.13648915506 6171742.188751917)</data>
+</edge>
+<edge source="1538609581" target="11064595484" id="0">
+  <data key="d8">140433331</data>
+  <data key="d9">living_street</data>
+  <data key="d12">Pasaje Ursucinio Peña</data>
+  <data key="d13">False</data>
+  <data key="d14">False</data>
+  <data key="d15">31.088813890404687</data>
+</edge>
+<edge source="1538609628" target="1538609659" id="0">
+  <data key="d8">140433329</data>
+  <data key="d9">living_street</data>
+  <data key="d10">1</data>
+  <data key="d12">Pasaje Sargento Rebolledo</data>
+  <data key="d13">False</data>
+  <data key="d14">False</data>
+  <data key="d15">65.22608487222828</data>
+</edge>
+<edge source="1538624886" target="1538624896" id="0">
+  <data key="d8">853942855</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">30</data>
+  <data key="d12">Avenida Bernardo O'Higgins</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">7.749410515705364</data>
+</edge>
+<edge source="1538624886" target="5397477280" id="0">
+  <data key="d8">853926056</data>
+  <data key="d9">secondary</data>
+  <data key="d10">2</data>
+  <data key="d11">30</data>
+  <data key="d12">Avenida Manso de Velasco</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">142.8578829662797</data>
+  <data key="d16">LINESTRING (318036.66382616083 6171298.031425519, 318030.319841124 6171307.981428828, 318028.3042409227 6171310.615819144, 317983.58229900815 6171379.416294128, 317959.3048571534 6171417.928496612)</data>
+</edge>
+<edge source="1538624896" target="858153717" id="0">
+  <data key="d8">853942853</data>
+  <data key="d9">secondary</data>
+  <data key="d10">2</data>
+  <data key="d11">30</data>
+  <data key="d12">Avenida Manso de Velasco</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">12.239855422688535</data>
+</edge>
+<edge source="1538624896" target="993210115" id="0">
+  <data key="d8">934498780</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">30</data>
+  <data key="d12">Avenida Bernardo O'Higgins</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">59.18140313274346</data>
+  <data key="d16">LINESTRING (318034.67261518346 6171290.558266597, 318028.77327421797 6171268.561876651, 318028.2003357964 6171266.431363815, 318019.0545810114 6171233.59736393)</data>
+</edge>
+<edge source="5397477280" target="5397477276" id="0">
+  <data key="d8">853926053</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Chillán</data>
+  <data key="d13">False</data>
+  <data key="d14">True</data>
+  <data key="d15">13.069578335054057</data>
+</edge>
+<edge source="5397477280" target="5397477268" id="0">
+  <data key="d8">566864833</data>
+  <data key="d9">tertiary</data>
+  <data key="d10">2</data>
+  <data key="d12">Membrillar</data>
+  <data key="d13">False</data>
+  <data key="d14">True</data>
+  <data key="d15">7.522684834454494</data>
+  <data key="d16">LINESTRING (317959.3048571534 6171417.928496612, 317956.83460805716 6171416.149002947, 317953.2065538042 6171413.514568629)</data>
+</edge>
+<edge source="5397477280" target="5397476709" id="0">
+  <data key="d8">603170254</data>
+  <data key="d9">secondary</data>
+  <data key="d10">2</data>
+  <data key="d11">30</data>
+  <data key="d12">Avenida Manso de Velasco</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">173.30528800259972</data>
+  <data key="d16">LINESTRING (317959.3048571534 6171417.928496612, 317954.78478285397 6171423.786793025, 317952.34565289156 6171426.956519434, 317916.3540067342 6171480.616606755, 317912.90320472064 6171485.763617156, 317871.5101251998 6171548.537676394, 317862.7370954481 6171561.590915367)</data>
+</edge>
+<edge source="1797749474" target="1797749465" id="0">
+  <data key="d8">168522753</data>
+  <data key="d9">living_street</data>
+  <data key="d13">False</data>
+  <data key="d14">False</data>
+  <data key="d15">52.509647663796244</data>
+</edge>
+<edge source="4788405184" target="4788405185" id="0">
+  <data key="d8">486134704</data>
+  <data key="d9">living_street</data>
+  <data key="d10">2</data>
+  <data key="d12">Pasaje Marambio</data>
+  <data key="d13">False</data>
+  <data key="d14">False</data>
+  <data key="d15">60.87414370584053</data>
+  <data key="d16">LINESTRING (317108.13252325944 6171127.629135849, 317094.5643379515 6171075.4335369505, 317092.8503693491 6171068.831060779)</data>
+</edge>
+<edge source="8604416208" target="8604416206" id="0">
+  <data key="d8">927398369</data>
+  <data key="d9">living_street</data>
+  <data key="d13">False</data>
+  <data key="d14">False</data>
+  <data key="d15">7.522072672982571</data>
+</edge>
+<edge source="8604416208" target="8604416207" id="0">
+  <data key="d8">927398369</data>
+  <data key="d9">living_street</data>
+  <data key="d13">False</data>
+  <data key="d14">True</data>
+  <data key="d15">6.198651538282428</data>
+</edge>
+<edge source="8604416208" target="5330419027" id="0">
+  <data key="d8">552028562</data>
+  <data key="d9">living_street</data>
+  <data key="d13">False</data>
+  <data key="d14">True</data>
+  <data key="d15">26.468597713988295</data>
+  <data key="d16">LINESTRING (317406.8987694848 6171317.061054786, 317399.3329183109 6171294.487610737, 317398.51005762885 6171292.008156095)</data>
+</edge>
+<edge source="5397476677" target="5397476678" id="0">
+  <data key="d8">559621063</data>
+  <data key="d9">primary_link</data>
+  <data key="d10">1</data>
+  <data key="d12">Avenida Bernardo O'Higgins</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">27.182351870169263</data>
+  <data key="d16">LINESTRING (318032.4552373906 6171248.3849280095, 318036.470963964 6171252.768955974, 318039.244777019 6171254.976029662, 318042.81030746363 6171257.054427309, 318044.67900377966 6171257.690328212, 318046.9126591645 6171258.433264188, 318050.3671727022 6171258.223796401, 318056.0017722773 6171256.814489849)</data>
+</edge>
+<edge source="5397476677" target="858153717" id="0">
+  <data key="d8">936120212</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">30</data>
+  <data key="d12">Avenida Bernardo O'Higgins</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">32.79631104457438</data>
+  <data key="d16">LINESTRING (318032.4552373906 6171248.3849280095, 318035.0956066238 6171258.31187017, 318036.40268835577 6171263.241796544, 318037.02630498976 6171265.595215902, 318040.86302796815 6171280.01717829)</data>
+</edge>
+<edge source="5397476685" target="5397477268" id="0">
+  <data key="d8">140434180</data>
+  <data key="d9">secondary</data>
+  <data key="d10">2</data>
+  <data key="d11">30</data>
+  <data key="d12">Avenida Manso de Velasco</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">174.64056525898604</data>
+  <data key="d16">LINESTRING (317855.0128755786 6171557.721897554, 317948.6024011083 6171419.914889583, 317953.2065538042 6171413.514568629)</data>
+</edge>
+<edge source="5397476685" target="5397477242" id="0">
+  <data key="d8">567214717</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">El Roble</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">26.780787452439263</data>
+  <data key="d16">LINESTRING (317855.0128755786 6171557.721897554, 317845.7371404113 6171561.345114239, 317830.29671919654 6171568.120170023)</data>
+</edge>
+<edge source="5397476685" target="993210146" id="0">
+  <data key="d8">567214718</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Chacabuco</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">126.10872926745361</data>
+  <data key="d16">LINESTRING (317855.0128755786 6171557.721897554, 317848.4486921603 6171557.392990293, 317845.03616318107 6171553.131712882, 317814.9921105091 6171453.7789110765, 317812.0802000225 6171444.13503708)</data>
+</edge>
+<edge source="5397477242" target="993210169" id="0">
+  <data key="d8">85621211</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">El Roble</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">113.50422868976638</data>
+</edge>
+<edge source="5397476701" target="5397477241" id="0">
+  <data key="d8">140434180</data>
+  <data key="d9">secondary</data>
+  <data key="d10">2</data>
+  <data key="d11">30</data>
+  <data key="d12">Avenida Manso de Velasco</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">68.07235798918747</data>
+  <data key="d16">LINESTRING (317801.6960078598 6171641.120636264, 317836.9877922643 6171588.112887152, 317839.2625307923 6171584.440652028)</data>
+</edge>
+<edge source="5397477241" target="5397476685" id="0">
+  <data key="d8">140434180</data>
+  <data key="d9">secondary</data>
+  <data key="d10">2</data>
+  <data key="d11">30</data>
+  <data key="d12">Avenida Manso de Velasco</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">31.05458592168007</data>
+</edge>
+<edge source="5397477241" target="5397477242" id="0">
+  <data key="d8">566864829</data>
+  <data key="d9">secondary_link</data>
+  <data key="d10">2</data>
+  <data key="d12">El Roble</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">19.694890022921527</data>
+  <data key="d16">LINESTRING (317839.2625307923 6171584.440652028, 317839.07442023966 6171579.077803103, 317838.30448831955 6171576.699298981, 317836.76574110833 6171574.216898501, 317830.29671919654 6171568.120170023)</data>
+</edge>
+<edge source="5397476709" target="5397476685" id="0">
+  <data key="d8">566864828</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">8.627290977845416</data>
+</edge>
+<edge source="5397476709" target="6164820479" id="0">
+  <data key="d8">603170254</data>
+  <data key="d9">secondary</data>
+  <data key="d10">2</data>
+  <data key="d11">30</data>
+  <data key="d12">Avenida Manso de Velasco</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">99.9253106818035</data>
+</edge>
+<edge source="6164820479" target="5397476701" id="0">
+  <data key="d8">93283048</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Manuel Soffia</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">6.612102832851386</data>
+</edge>
+<edge source="6164820479" target="5397477295" id="0">
+  <data key="d8">603170254</data>
+  <data key="d9">secondary</data>
+  <data key="d10">2</data>
+  <data key="d11">30</data>
+  <data key="d12">Avenida Manso de Velasco</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">94.45005826587791</data>
+  <data key="d16">LINESTRING (317807.3169415409 6171644.615426097, 317797.5942973388 6171659.280964311, 317758.37624229386 6171719.64529652, 317755.9098912004 6171723.724277316)</data>
+</edge>
+<edge source="5397477276" target="5397477280" id="0">
+  <data key="d8">853926053</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Chillán</data>
+  <data key="d13">False</data>
+  <data key="d14">False</data>
+  <data key="d15">13.069578335054057</data>
+</edge>
+<edge source="5397477276" target="5458177853" id="0">
+  <data key="d8">853926055</data>
+  <data key="d9">secondary</data>
+  <data key="d10">2</data>
+  <data key="d11">30</data>
+  <data key="d12">Avenida Manso de Velasco</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">25.228576872721302</data>
+  <data key="d16">LINESTRING (317959.2309661514 6171404.889788616, 317971.15936270636 6171385.363265108, 317972.4453078817 6171383.435743945)</data>
+</edge>
+<edge source="5458177853" target="1538624896" id="0">
+  <data key="d8">853926055</data>
+  <data key="d9">secondary</data>
+  <data key="d10">2</data>
+  <data key="d11">30</data>
+  <data key="d12">Avenida Manso de Velasco</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">111.91419383176245</data>
+  <data key="d16">LINESTRING (317972.4453078817 6171383.435743945, 317977.2396419601 6171376.229179371, 318021.0998761096 6171310.651683755, 318025.65717741917 6171303.828780524, 318027.5242630737 6171301.280234763, 318034.67261518346 6171290.558266597)</data>
+</edge>
+<edge source="5397477295" target="5397477293" id="0">
+  <data key="d8">562664389</data>
+  <data key="d9">residential</data>
+  <data key="d10">2</data>
+  <data key="d12">Valdivia</data>
+  <data key="d13">False</data>
+  <data key="d14">False</data>
+  <data key="d15">13.332906613566395</data>
+</edge>
+<edge source="5397477295" target="5397477298" id="0">
+  <data key="d8">562664390</data>
+  <data key="d9">secondary</data>
+  <data key="d10">2</data>
+  <data key="d11">30</data>
+  <data key="d12">Avenida Manso de Velasco</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">26.44322829663024</data>
+  <data key="d16">LINESTRING (317755.9098912004 6171723.724277316, 317754.2787596504 6171725.9334604535, 317749.60334205616 6171733.142268831, 317741.3886911444 6171745.784774231)</data>
+</edge>
+<edge source="5397477298" target="5397477299" id="0">
+  <data key="d8">566864831</data>
+  <data key="d9">living_street</data>
+  <data key="d10">1</data>
+  <data key="d12">Pasaje Central</data>
+  <data key="d13">False</data>
+  <data key="d14">False</data>
+  <data key="d15">7.204319151040655</data>
+</edge>
+<edge source="5397477299" target="5397477298" id="0">
+  <data key="d8">566864831</data>
+  <data key="d9">living_street</data>
+  <data key="d10">1</data>
+  <data key="d12">Pasaje Central</data>
+  <data key="d13">False</data>
+  <data key="d14">True</data>
+  <data key="d15">7.204319151040655</data>
+</edge>
+<edge source="5397477299" target="5397477293" id="0">
+  <data key="d8">140434180</data>
+  <data key="d9">secondary</data>
+  <data key="d10">2</data>
+  <data key="d11">30</data>
+  <data key="d12">Avenida Manso de Velasco</data>
+  <data key="d13">True</data>
+  <data key="d14">False</data>
+  <data key="d15">38.068404044016404</data>
+  <data key="d16">LINESTRING (317735.13648915506 6171742.188751917, 317749.6673100468 6171720.106262452, 317752.8837042289 6171715.22098142, 317756.04330708773 6171710.4233455835)</data>
+</edge>
+<edge source="5397477299" target="8127803820" id="0">
+  <data key="d8">566864831</data>
+  <data key="d9">living_street</data>
+  <data key="d10">1</data>
+  <data key="d12">Pasaje Central</data>
+  <data key="d13">False</data>
+  <data key="d14">False</data>
+  <data key="d15">38.26402533559875</data>
+  <data key="d16">LINESTRING (317735.13648915506 6171742.188751917, 317730.7956617237 6171739.395957788, 317714.7282447157 6171729.060256067, 317710.9649459433 6171715.582717205)</data>
+</edge>
+<edge source="8127803821" target="8127803822" id="0">
+  <data key="d8">140432847</data>
+  <data key="d9">living_street</data>
+  <data key="d10">1</data>
+  <data key="d12">Pasaje Maturana</data>
+  <data key="d13">False</data>
+  <data key="d14">True</data>
+  <data key="d15">13.242990465775204</data>
+</edge>
+<edge source="8127803821" target="8127803819" id="0">
+  <data key="d8">872825470</data>
+  <data key="d9">living_street</data>
+  <data key="d10">1</data>
+  <data key="d12">Pasaje Maturana</data>
+  <data key="d13">False</data>
+  <data key="d14">True</data>
+  <data key="d15">49.91415469339324</data>
+  <data key="d16">LINESTRING (317660.03439948184 6171760.659335636, 317679.2803188748 6171755.457399023, 317671.45284089283 6171726.543542143)</data>
+</edge>
+<edge source="8127803822" target="8127803821" id="0">
+  <data key="d8">140432847</data>
+  <data key="d9">living_street</data>
+  <data key="d10">1</data>
+  <data key="d12">Pasaje Maturana</data>
+  <data key="d13">False</data>
+  <data key="d14">False</data>
+  <data key="d15">13.242990465775204</data>
+</edge>
+<edge source="8604416206" target="8604416208" id="0">
+  <data key="d8">927398369</data>
+  <data key="d9">living_street</data>
+  <data key="d13">False</data>
+  <data key="d14">True</data>
+  <data key="d15">7.522072672982571</data>
+</edge>
+<edge source="8604416207" target="8604416208" id="0">
+  <data key="d8">927398369</data>
+  <data key="d9">living_street</data>
+  <data key="d13">False</data>
+  <data key="d14">False</data>
+  <data key="d15">6.198651538282428</data>
+</edge>
+</graph></graphml>

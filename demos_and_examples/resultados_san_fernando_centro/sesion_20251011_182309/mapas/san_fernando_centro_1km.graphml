@@ -17,7 +17,7 @@
 <key id="d2" for="graph" attr.name="crs" attr.type="string"/>
 <key id="d1" for="graph" attr.name="created_with" attr.type="string"/>
 <key id="d0" for="graph" attr.name="created_date" attr.type="string"/>
-<graph edgedefault="directed"><data key="d0">2025-10-10 10:02:08</data>
+<graph edgedefault="directed"><data key="d0">2025-10-11 18:23:37</data>
 <data key="d1">OSMnx 2.0.6</data>
 <data key="d2">EPSG:32719</data>
 <data key="d3">True</data>
@@ -4211,7 +4211,7 @@
   <data key="d8">[140430728, 713803499]</data>
   <data key="d9">living_street</data>
   <data key="d10">2</data>
-  <data key="d11">['El Roble', 'Julio Montt Salamanca']</data>
+  <data key="d11">['Julio Montt Salamanca', 'El Roble']</data>
   <data key="d12">True</data>
   <data key="d13">False</data>
   <data key="d14">101.57260036392903</data>
@@ -7301,7 +7301,7 @@
 <edge source="1081381888" target="993210218" id="0">
   <data key="d8">[140432845, 93283038]</data>
   <data key="d9">residential</data>
-  <data key="d11">['Urriola', 'Curalí']</data>
+  <data key="d11">['Curalí', 'Urriola']</data>
   <data key="d12">True</data>
   <data key="d13">False</data>
   <data key="d14">203.15836077213115</data>
@@ -8441,7 +8441,7 @@
   <data key="d8">[140432842, 93283348]</data>
   <data key="d9">residential</data>
   <data key="d10">2</data>
-  <data key="d11">['Los Nogales', 'Los Almendros']</data>
+  <data key="d11">['Los Almendros', 'Los Nogales']</data>
   <data key="d12">False</data>
   <data key="d13">False</data>
   <data key="d14">160.05468983717955</data>
@@ -9468,7 +9468,7 @@
   <data key="d8">[640441201, 104029958]</data>
   <data key="d9">living_street</data>
   <data key="d10">1</data>
-  <data key="d11">['Pasaje 2', 'Pasaje Pedro Gregorio de Elso']</data>
+  <data key="d11">['Pasaje Pedro Gregorio de Elso', 'Pasaje 2']</data>
   <data key="d12">False</data>
   <data key="d13">False</data>
   <data key="d14">68.72636918977071</data>
@@ -9508,7 +9508,7 @@
   <data key="d8">[640441201, 104029958]</data>
   <data key="d9">living_street</data>
   <data key="d10">1</data>
-  <data key="d11">['Pasaje 2', 'Pasaje Pedro Gregorio de Elso']</data>
+  <data key="d11">['Pasaje Pedro Gregorio de Elso', 'Pasaje 2']</data>
   <data key="d12">False</data>
   <data key="d13">True</data>
   <data key="d14">68.7263691897707</data>
